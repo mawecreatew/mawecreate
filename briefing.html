@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Briefing | MaweCreate</title>
+<!-- Página privada: só abre com o link do cliente. Fica fora do menu, do sitemap e das buscas. -->
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#161A23">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+:root{--tinta:#161A23;--vinho:#6B1E2E;--rosa:#E9C6CC;--papel:#F1ECE8;--fumaca:#8C8A93;--linha:#DDD3CF}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--papel);color:var(--tinta);font:19px/1.55 "Instrument Sans",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.top{background:var(--tinta);color:var(--papel);padding:18px max(5vw,20px)}
+.top .in{max-width:680px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.wm{display:inline-grid;justify-items:center;line-height:1;text-decoration:none;color:var(--papel)}
+.wm .w{font-family:Fraunces,serif;font-variation-settings:"SOFT" 100,"opsz" 144;font-weight:500;font-size:30px;letter-spacing:-.01em}
+.wm em{font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144;font-style:italic}
+.wm small{font-size:9px;letter-spacing:.5em;margin:4px -.5em 0 0;opacity:.8}
+.top .k{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--rosa)}
+main{max-width:680px;margin:0 auto;padding:28px max(5vw,20px) 120px}
+.hi{padding:6px 0 26px}
+.hi .k{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--vinho)}
+.hi h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(40px,11vw,60px);line-height:.98;margin:12px 0 14px;letter-spacing:-.01em}
+.hi h1 i{background:linear-gradient(transparent 58%,var(--rosa) 58%,var(--rosa) 92%,transparent 92%);padding:0 .08em}
+.hi p{margin:0;color:#4A4752}
+.bar{height:6px;border-radius:9px;background:var(--linha);overflow:hidden;margin:0 0 10px}
+.bar i{display:block;height:100%;width:0;background:var(--vinho);transition:width .3s}
+.count{font-size:15px;color:var(--fumaca);margin:0 0 22px}
+.step{display:none;background:#fff;border-radius:26px;padding:28px 24px;box-shadow:0 18px 40px rgba(22,26,35,.07)}
+.step.on{display:block;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.step .sec{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--vinho);margin:0 0 10px}
+.step h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(30px,8vw,40px);line-height:1.05;margin:0 0 10px}
+.step .h{color:#5A5762;font-size:17px;margin:0 0 20px}
+label.f{display:grid;gap:8px;font-weight:600;font-size:17px;margin-bottom:18px}
+input.t,textarea{width:100%;font:19px "Instrument Sans",sans-serif;color:var(--tinta);background:var(--papel);border:1.5px solid var(--linha);border-radius:16px;padding:15px 16px}
+textarea{min-height:140px;resize:vertical;line-height:1.5}
+input.t:focus,textarea:focus{outline:none;border-color:var(--vinho);background:#fff}
+.ch{display:grid;gap:10px;margin-bottom:6px}
+.ch label{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1.5px solid var(--linha);border-radius:16px;cursor:pointer;font-size:18px;line-height:1.3;background:var(--papel)}
+.ch input{appearance:none;width:24px;height:24px;flex:0 0 auto;border:2px solid var(--fumaca);border-radius:50%;margin:0;display:grid;place-items:center}
+.ch input[type=checkbox]{border-radius:7px}
+.ch input:checked{border-color:var(--vinho);background:var(--vinho);box-shadow:inset 0 0 0 4px #fff}
+.ch input[type=checkbox]:checked{box-shadow:none;background:var(--vinho) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7'/%3E%3C/svg%3E") center/16px no-repeat}
+.ch label:has(input:checked){border-color:var(--vinho);background:#fff}
+.err{color:var(--vinho);font-weight:600;font-size:16px;min-height:22px;margin:4px 0 0}
+.nav{display:flex;gap:12px;margin-top:18px}
+.btn{flex:1;min-height:58px;border-radius:999px;font:600 18px "Instrument Sans",sans-serif;cursor:pointer;border:1.5px solid var(--tinta);background:transparent;color:var(--tinta)}
+.btn.p{background:var(--tinta);color:var(--papel)}
+.btn.v{background:var(--vinho);border-color:var(--vinho);color:var(--papel)}
+.btn.back{flex:0 0 auto;padding:0 22px}
+.saved{font-size:15px;color:var(--fumaca);text-align:center;margin:18px 0 0}
+.rev{display:grid;gap:14px;margin:0 0 8px}
+.rev div{border-bottom:1px solid var(--linha);padding-bottom:12px}
+.rev b{display:block;font-size:14px;letter-spacing:.06em;color:var(--fumaca);font-weight:600;margin-bottom:2px}
+.rev span{white-space:pre-wrap}
+.note{background:var(--papel);border-left:4px solid var(--vinho);border-radius:12px;padding:16px 18px;font-size:17px;margin:20px 0 0}
+.gate,.done{text-align:center;padding:40px 10px}
+.gate h1,.done h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(38px,10vw,54px);line-height:1;margin:0 0 16px}
+.gate p,.done p{color:#4A4752;margin:0 auto 26px;max-width:34ch}
+.gate a,.done a{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;border-radius:999px;background:var(--tinta);color:var(--papel);font-weight:600;text-decoration:none}
+.seal{width:120px;height:120px;margin:0 auto 26px;border-radius:50%;background:var(--vinho);display:grid;place-items:center;color:var(--papel);font-family:Fraunces,serif;font-variation-settings:"SOFT" 100;font-size:30px;line-height:.9;text-align:center;box-shadow:inset 0 0 0 8px rgba(233,198,204,.35)}
+.gen{background:#fff;border-radius:26px;padding:28px 24px}
+.gen code{display:block;word-break:break-all;background:var(--papel);border-radius:12px;padding:14px;font-size:15px;margin:10px 0 14px}
+@media (prefers-reduced-motion:reduce){.step.on{animation:none}.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+ <span class="wm" aria-label="MaweCreate"><span class="w">m<em>a</em>we</span><small>CREATE</small></span>
+ <span class="k">Briefing</span>
+</div></header>
+<main id="app" aria-live="polite"></main>
+
+<script>
+{
+/* ============================================================
+   BRIEFING DA MAWECREATE
+   Link do cliente:  briefing.html?c=Nome%20do%20Cliente&s=site,google
+     c = nome do negócio (aparece no topo)
+     s = serviços contratados: site, google, instagram, sistema
+   Gerador de links (só para vocês):  briefing.html#gerar
+   Para mudar uma pergunta, edite a lista PERGUNTAS abaixo.
+   ============================================================ */
+const WA = '5547992088468';
+
+const BASE = [
+ {id:'negocio', sec:'O seu negócio', q:'Como o seu negócio deve aparecer?', h:'Do jeito que você quer que o cliente leia.', campos:[['nome','Nome do negócio','t']]},
+ {id:'faz', sec:'O seu negócio', q:'O que vocês fazem, e para quem?', h:'Uma ou duas frases, como se estivesse explicando para um cliente novo.', campos:[['faz','','a']]},
+ {id:'difer', sec:'O seu negócio', q:'Por que o cliente escolhe vocês?', h:'O que vocês fazem melhor, o que os clientes mais elogiam.', campos:[['difer','','a']]},
+ {id:'cliente', sec:'O seu negócio', q:'Quem é o seu cliente ideal?', h:'Idade, cidade, o que ele procura. Pode ser bem simples.', campos:[['cliente','','a']]},
+ {id:'contatos', sec:'Contatos', q:'Onde o cliente encontra vocês?', h:'Só o que deve aparecer para o público.', campos:[['whats','WhatsApp','t','tel'],['insta','Instagram','t'],['email','E-mail (opcional)','t','email'],['ender','Endereço ou região de atendimento','t'],['horario','Horário de atendimento','t']]},
+];
+const MOD = {
+ site:[
+  {id:'obj', sec:'Site', q:'Qual é o principal objetivo do site?', tipo:'radio', o:['Receber pedidos ou orçamentos','Agendar horários','Mostrar o meu trabalho','Passar confiança para quem não me conhece','Vender um curso ou produto digital','Outro']},
+  {id:'secoes', sec:'Site', q:'O que precisa ter no site?', h:'Pode marcar quantas quiser.', tipo:'check', o:['Sobre o negócio','Serviços ou cardápio','Preços','Galeria de fotos','Depoimentos de clientes','Perguntas frequentes','Mapa e como chegar','Equipe']},
+  {id:'itens', sec:'Site', q:'Quais produtos ou serviços entram no site?', h:'Com preço, se for mostrar. Se for mais fácil, escreva "mando por foto" e envie no WhatsApp.', campos:[['itens','','a']]},
+  {id:'marca', sec:'Site', q:'Vocês já têm logo e cores?', tipo:'radio', o:['Sim, tenho logo e cores definidas','Tenho só o logo','Ainda não tenho']},
+  {id:'refs', sec:'Site', q:'Tem algum site que você gosta?', h:'Pode ser de qualquer área. Cole os links ou escreva o nome. Opcional.', campos:[['refs','','a']], opcional:1},
+  {id:'dominio', sec:'Site', q:'E o endereço do site (domínio)?', h:'Exemplo: seunegocio.com.br. O domínio fica no seu nome e custa cerca de R$ 40 por ano.', tipo:'radio', o:['Já tenho um domínio','Quero um domínio .com.br','Ainda não sei']},
+ ],
+ google:[
+  {id:'gperfil', sec:'Google', q:'Vocês já aparecem no Google?', tipo:'radio', o:['Já tenho perfil e tenho acesso','Tenho perfil, mas perdi o acesso','Ainda não tenho perfil','Não sei']},
+  {id:'gcat', sec:'Google', q:'Como o cliente procura vocês no Google?', h:'As palavras que ele digitaria. Exemplo: "salgados para festa Brusque".', campos:[['gcat','','a']]},
+ ],
+ instagram:[
+  {id:'iobj', sec:'Instagram', q:'O que você quer que o Instagram faça pelo negócio?', tipo:'check', o:['Atrair clientes novos','Mostrar o dia a dia','Divulgar promoções','Passar mais profissionalismo','Explicar os serviços']},
+  {id:'itom', sec:'Instagram', q:'Como o negócio deve falar?', tipo:'radio', o:['Próximo e descontraído','Profissional e direto','Elegante e sofisticado','Divertido']},
+  {id:'irefs', sec:'Instagram', q:'Tem algum perfil que você admira?', h:'De qualquer área. Opcional.', campos:[['irefs','','a']], opcional:1},
+ ],
+ sistema:[
+  {id:'shoje', sec:'Sistema', q:'Como vocês controlam isso hoje?', h:'Caderno, planilha, WhatsApp, cabeça... Conta como funciona.', campos:[['shoje','','a']]},
+  {id:'squem', sec:'Sistema', q:'Quem vai usar o sistema?', tipo:'radio', o:['Só eu','Eu e mais uma pessoa','Uma equipe','Meus clientes também']},
+  {id:'stelas', sec:'Sistema', q:'O que o sistema precisa fazer?', h:'Liste o que vier na cabeça: cadastrar, ver um resumo do mês, avisar de algo...', campos:[['stelas','','a']]},
+  {id:'sonde', sec:'Sistema', q:'Onde vai ser usado?', tipo:'check', o:['No celular','No computador']},
+ ],
+};
+const FIM = [
+ {id:'prazo', sec:'Para fechar', q:'Tem alguma data importante?', h:'Uma inauguração, uma campanha, uma data que o projeto precisa estar pronto. Opcional.', campos:[['prazo','','a']], opcional:1},
+ {id:'mais', sec:'Para fechar', q:'Quer contar mais alguma coisa?', h:'Qualquer detalhe que ajude a gente. Opcional.', campos:[['mais','','a']], opcional:1},
+ {id:'revisao', sec:'Revisão', q:'Confira as suas respostas', revisao:1},
+];
+const NOMES = {site:'Site', google:'Google', instagram:'Instagram', sistema:'Sistema'};
+
+const app = document.getElementById('app');
+const P = new URLSearchParams(location.search);
+const cliente = (P.get('c')||'').trim().slice(0,80);
+const servicos = (P.get('s')||'site').split(',').map(s=>s.trim()).filter(s=>MOD[s]);
+const el = (tag, attrs={}, ...kids) => { const e=document.createElement(tag); for (const [k,v] of Object.entries(attrs)) { if (k==='class') e.className=v; else if (k==='text') e.textContent=v; else e.setAttribute(k,v); } kids.flat().forEach(k=>k!=null&&e.append(k)); return e; };
+
+/* ---------- gerador de links (para a agência) ---------- */
+if (location.hash === '#gerar') {
+  const nome = el('input',{class:'t',id:'gnome',placeholder:'Ex.: Leci Salgados'});
+  const box = el('div',{class:'ch'}, Object.entries(NOMES).map(([k,v])=>el('label',{}, el('input',{type:'checkbox',value:k}), v)));
+  box.querySelector('input').checked = true;
+  const out = el('code',{text:'Preencha o nome e escolha os serviços.'});
+  const copiar = el('button',{class:'btn p',type:'button',text:'Copiar link'});
+  const gerar = () => { const s=[...box.querySelectorAll('input:checked')].map(i=>i.value).join(','); const n=nome.value.trim(); out.textContent = n && s ? `${location.origin}${location.pathname}?c=${encodeURIComponent(n)}&s=${s}` : 'Preencha o nome e escolha os serviços.'; };
+  nome.addEventListener('input',gerar); box.addEventListener('change',gerar);
+  copiar.addEventListener('click',()=>{ if(out.textContent.startsWith('http')){ navigator.clipboard.writeText(out.textContent).then(()=>{copiar.textContent='Copiado!';setTimeout(()=>copiar.textContent='Copiar link',1500)}); } });
+  app.append(el('div',{class:'hi'}, el('p',{class:'k',text:'Só para a agência'}), el('h1',{text:'Gerar link de briefing'})),
+    el('div',{class:'gen'}, el('label',{class:'f'},'Nome do cliente', nome), el('p',{class:'sec',style:'font-weight:600;font-size:17px;margin:0 0 10px',text:'Serviços contratados'}), box, out, copiar));
+}
+/* ---------- sem link de cliente: nada aparece ---------- */
+else if (!cliente) {
+  app.append(el('div',{class:'gate'}, el('div',{class:'seal'},'ma',el('br'),'we'), el('h1',{text:'Link exclusivo para clientes'}),
+    el('p',{text:'Esta página é usada pelos clientes da MaweCreate durante o projeto. Quer conversar com a gente?'}),
+    el('a',{href:`https://wa.me/${WA}?text=${encodeURIComponent('Olá! Vim pelo site da MaweCreate.')}`,target:'_blank',rel:'noopener',text:'Falar no WhatsApp'})));
+}
+/* ---------- briefing do cliente ---------- */
+else {
+  const STEPS = [...BASE, ...servicos.flatMap(s=>MOD[s]), ...FIM];
+  const KEY = 'mawe-briefing:'+cliente.toLowerCase()+':'+servicos.join(',');
+  let R = {}; try { R = JSON.parse(localStorage.getItem(KEY)||'{}'); } catch(e) {}
+  if (!R.nome) R.nome = cliente;
+  const salvar = () => { try { localStorage.setItem(KEY, JSON.stringify(R)); } catch(e) {} };
+
+  const intro = el('div',{class:'hi'}, el('p',{class:'k',text:'Briefing · '+servicos.map(s=>NOMES[s]).join(', ')}));
+  const h1 = el('h1'); h1.append('Vamos conhecer a ', el('i',{text:cliente}));
+  intro.append(h1, el('p',{text:'Suas respostas viram o ponto de partida do projeto. Leva uns 10 minutos, e dá para parar e continuar depois: fica tudo salvo neste celular.'}));
+  const bar = el('div',{class:'bar'}, el('i')), count = el('p',{class:'count'});
+  app.append(intro, bar, count);
+
+  const respostaTexto = s => {
+    if (s.campos) return s.campos.map(([k,l])=> (R[k]||'').trim() ? (s.campos.length>1 && l ? l+': ' : '')+R[k].trim() : '').filter(Boolean).join('\n');
+    const v = R[s.id]; return Array.isArray(v) ? v.join(', ') : (v||'');
+  };
+
+  const cards = STEPS.map((s,i) => {
+    const card = el('section',{class:'step',id:'s-'+s.id});
+    card.append(el('p',{class:'sec',text:s.sec}), el('h2',{text:s.q}));
+    if (s.h) card.append(el('p',{class:'h',text:s.h}));
+    if (s.campos) s.campos.forEach(([k,l,t,mode]) => {
+      const inp = t==='a' ? el('textarea',{name:k}) : el('input',{class:'t',name:k,type:mode==='email'?'email':'text',...(mode==='tel'?{inputmode:'tel'}:{})});
+      inp.value = R[k]||''; inp.addEventListener('input',()=>{R[k]=inp.value;salvar();});
+      card.append(l ? el('label',{class:'f'}, l, inp) : inp);
+    });
+    if (s.o) {
+      const box = el('div',{class:'ch'});
+      s.o.forEach(o => { const inp = el('input',{type:s.tipo==='check'?'checkbox':'radio',name:s.id,value:o});
+        if (s.tipo==='check' ? (R[s.id]||[]).includes(o) : R[s.id]===o) inp.checked = true;
+        inp.addEventListener('change',()=>{ R[s.id] = s.tipo==='check' ? [...box.querySelectorAll('input:checked')].map(x=>x.value) : o; salvar(); err.textContent='';
+          if (s.tipo!=='check') setTimeout(()=>ir(i+1),250); });
+        box.append(el('label',{}, inp, o)); });
+      card.append(box);
+    }
+    const rev = s.revisao ? el('div',{class:'rev'}) : null;
+    if (rev) card.append(rev, el('div',{class:'note',text:'Depois de enviar, mande no WhatsApp: o logo (se tiver), de 5 a 10 fotos do negócio e qualquer material que ajude.'}));
+    const err = el('p',{class:'err'});
+    const nav = el('div',{class:'nav'});
+    if (i>0) { const b=el('button',{class:'btn back',type:'button','aria-label':'Voltar',text:'←'}); b.onclick=()=>ir(i-1); nav.append(b); }
+    const go = el('button',{class: s.revisao ? 'btn v' : 'btn p', type:'button', text: s.revisao ? 'Enviar pelo WhatsApp' : (i===0?'Começar':'Continuar')});
+    go.onclick = () => {
+      if (s.revisao) return enviar();
+      if (!s.opcional && !respostaTexto(s).trim()) { err.textContent = s.o ? 'Escolha uma opção para continuar.' : 'Escreva uma resposta para continuar.'; return; }
+      ir(i+1);
+    };
+    nav.append(go); card.append(err, nav);
+    card._rev = rev; return card;
+  });
+  cards.forEach(c=>app.append(c));
+  app.append(el('p',{class:'saved',text:'Suas respostas ficam salvas automaticamente neste celular.'}));
+
+  const montarRevisao = rev => { rev.replaceChildren(...STEPS.filter(s=>!s.revisao).map(s=>{ const t=respostaTexto(s); return t ? el('div',{}, el('b',{text:s.q}), el('span',{text:t})) : null; }).filter(Boolean)); };
+
+  let atual = 0;
+  const ir = i => { atual = Math.max(0,Math.min(STEPS.length-1,i));
+    cards.forEach((c,k)=>c.classList.toggle('on',k===atual));
+    if (cards[atual]._rev) montarRevisao(cards[atual]._rev);
+    bar.firstChild.style.width = ((atual+1)/STEPS.length*100)+'%';
+    count.textContent = `Etapa ${atual+1} de ${STEPS.length}`;
+    R._etapa = atual; salvar();
+    if (atual>0) bar.scrollIntoView({behavior:'smooth',block:'start'}); };
+
+  const enviar = () => {
+    const linhas = [`*Briefing: ${R.nome||cliente}*`, `Serviços: ${servicos.map(s=>NOMES[s]).join(', ')}`, ''];
+    let sec='';
+    STEPS.filter(s=>!s.revisao).forEach(s=>{ const t=respostaTexto(s); if(!t) return; if(s.sec!==sec){ sec=s.sec; linhas.push('', `*${sec.toUpperCase()}*`); } linhas.push(`_${s.q}_`, t, ''); });
+    window.open(`https://wa.me/${WA}?text=${encodeURIComponent(linhas.join('\n').replace(/\n{3,}/g,'\n\n').trim())}`,'_blank','noopener');
+    R._enviado = new Date().toISOString(); salvar();
+    app.replaceChildren(el('div',{class:'done'}, el('div',{class:'seal'},'ma',el('br'),'we'), el('h1',{text:'Recebemos o seu briefing'}),
+      el('p',{text:'O WhatsApp abriu com as suas respostas. É só tocar em enviar. Depois, mande o logo e as fotos por lá também.'}),
+      el('a',{href:'#',text:'Abrir o WhatsApp de novo',onclick:'return false'})));
+    app.querySelector('.done a').addEventListener('click',enviar);
+  };
+
+  ir(Math.min(R._etapa||0, STEPS.length-1));
+}
+}
+</script>
+</body>
+</html>
