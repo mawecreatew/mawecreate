@@ -93,6 +93,8 @@ img{display:block;max-width:100%}
 .phone{position:relative;aspect-ratio:9/15;border-radius:28px;overflow:hidden;border:1px solid rgba(241,236,232,.16);background:#141821;cursor:zoom-in;box-shadow:0 24px 50px -28px rgba(0,0,0,.8)}
 .phone img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s}
 .card:hover .phone img{transform:scale(1.03)}
+.phone.live{cursor:pointer;display:block}
+.phone.live iframe{position:absolute;top:0;left:0;width:390px;height:650px;border:0;transform-origin:0 0;pointer-events:none;background:#141821}
 .phone .ver{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(22,26,35,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:var(--cream);font-size:12px;letter-spacing:.08em;padding:7px 14px;border-radius:999px;white-space:nowrap}
 .card .tag{margin-top:20px}
 .card h3{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.1;margin:6px 0 8px}
@@ -296,6 +298,22 @@ const conceito = [
     telas: ['framboesa-1.webp','framboesa-2.webp','framboesa-3.webp','framboesa-4.webp','framboesa-5.webp','framboesa-6.webp']
   },
   {
+    nome: 'Miolo',
+    tipo: 'cardapio',
+    tag: 'Padaria sem glúten · Site com cardápio e encomendas',
+    texto: 'Cardápio por categoria, encomenda de tortas e montagem de cestas com pedido pronto no WhatsApp.',
+    link: 'https://miolodemo.vercel.app/',
+    aoVivo: true
+  },
+  {
+    nome: 'Maré Pet',
+    tipo: 'site',
+    tag: 'Pet shop e clínica veterinária · Site com animações',
+    texto: 'Serviços, manejo positivo, galeria do espaço e agendamento direto pelo WhatsApp, com animações que encantam.',
+    link: 'https://marepet-demo.vercel.app/',
+    aoVivo: true
+  },
+  {
     nome: 'DW Prime',
     tipo: 'site',
     tag: 'Estética automotiva · Site one page',
@@ -328,18 +346,27 @@ document.getElementById('lista-clientes').innerHTML = clientes.map((p,i) => `
 
 document.getElementById('lista-conceito').innerHTML = conceito.map((p,i) => `
   <article class="card reveal" data-tipo="${p.tipo}">
-    <div class="phone" data-g="p${i}">
+    ${p.aoVivo
+      ? `<a class="phone live" href="${p.link}" target="_blank" rel="noopener" aria-label="Abrir o site ${esc(p.nome)}"><iframe src="${p.link}" title="Prévia do site ${esc(p.nome)}" loading="lazy" tabindex="-1" aria-hidden="true"></iframe><span class="ver">Abrir site</span></a>`
+      : `<div class="phone" data-g="p${i}">
       <img src="${IMG+p.telas[0]}" alt="Primeira tela do site ${esc(p.nome)}" loading="lazy">
       <span class="ver">Ver telas</span>
-    </div>
+    </div>`}
     <span class="tag">${esc(p.tag)}</span>
     <h3>${esc(p.nome)}</h3>
     <p>${esc(p.texto)}</p>
     <div class="actions">
       <a class="btn btn-gold" href="${p.link}" target="_blank" rel="noopener">Abrir site</a>
-      <button class="btn btn-line" data-g="p${i}">Ver telas</button>
+      ${p.aoVivo ? '' : `<button class="btn btn-line" data-g="p${i}">Ver telas</button>`}
     </div>
   </article>`).join('');
+
+/* prévia ao vivo: ajusta o site ao tamanho do celular */
+const ajustar = () => document.querySelectorAll('.phone.live').forEach(ph => {
+  const f = ph.querySelector('iframe'); if (f) f.style.transform = `scale(${ph.clientWidth/390})`;
+});
+ajustar(); addEventListener('resize', ajustar);
+if (window.ResizeObserver) document.querySelectorAll('.phone.live').forEach(ph => new ResizeObserver(ajustar).observe(ph));
 
 /* filtros */
 const secs = {clientes: document.getElementById('clientes'), conceito: document.getElementById('conceito')};
