@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnóstico gratuito | MaweCreate</title>
+<meta name="description" content="Responda 5 perguntas rápidas e descubra o que o seu negócio precisa primeiro: site, Google Meu Negócio, cardápio digital, landing page ou sistema.">
+<link rel="canonical" href="https://mawecreate.com.br/diagnostico.html">
+<meta name="theme-color" content="#161A23">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="MaweCreate">
+<meta property="og:title" content="Descubra o que o seu negócio precisa | MaweCreate">
+<meta property="og:description" content="Diagnóstico gratuito em 1 minuto: veja por onde começar a presença digital do seu negócio.">
+<meta property="og:url" content="https://mawecreate.com.br/diagnostico.html">
+<meta property="og:image" content="https://mawecreate.com.br/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#161A23; --bg2:#1F2430; --bg3:#262D3D; --line:rgba(241,236,232,.13);
+  --cream:#F1ECE8; --soft:rgba(241,236,232,.68); --rose:#E9C6CC; --rose2:#F3DCE0; --wine:#6B1E2E;
+  --serif:'Instrument Serif',Georgia,serif; --sans:'Instrument Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:radial-gradient(120% 60% at 50% 0%,rgba(233,198,204,.16),transparent 60%),var(--bg);color:var(--cream);font-family:var(--sans);font-weight:400;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.page{width:min(480px,100% - 36px);margin:0 auto;padding:26px 0 40px}
+
+.bar-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}
+.bar-top a{font-size:14px;color:var(--soft)}
+.bar-top img{width:96px;height:auto}
+
+.prog{height:4px;border-radius:99px;background:rgba(241,236,232,.1);overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--rose);border-radius:99px;transition:width .35s ease}
+.count{font-size:13px;color:var(--soft);margin:10px 0 24px;letter-spacing:.04em}
+
+.intro .eyebrow,.res .eyebrow{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--rose)}
+.intro h1{font-family:var(--serif);font-weight:400;font-size:40px;line-height:1.05;margin:12px 0 14px}
+.intro h1 em{color:var(--rose2)}
+.intro p{font-size:17px;color:var(--soft);max-width:34ch}
+.intro ul{list-style:none;margin:22px 0 28px;display:grid;gap:10px}
+.intro li{font-size:16px;display:flex;gap:10px;align-items:flex-start}
+.intro li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--rose);margin-top:9px}
+
+.q h2{font-family:var(--serif);font-weight:400;font-size:31px;line-height:1.1;margin-bottom:8px}
+.q .hint{font-size:15px;color:var(--soft);margin-bottom:20px}
+.opts{display:grid;gap:10px}
+.opt{width:100%;text-align:left;cursor:pointer;padding:16px 18px;border-radius:16px;background:var(--bg2);border:1px solid var(--line);color:var(--cream);font-size:17px;font-weight:500;line-height:1.3;transition:border-color .2s,background .2s,transform .15s}
+.opt small{display:block;font-size:14px;font-weight:400;color:var(--soft);margin-top:3px}
+.opt:hover{border-color:rgba(241,236,232,.32)}
+.opt:active{transform:scale(.985)}
+.opt.sel{background:var(--cream);color:var(--bg);border-color:var(--cream)}
+.opt.sel small{color:rgba(22,26,35,.7)}
+.back{margin-top:18px;background:none;border:0;color:var(--soft);font-size:15px;cursor:pointer;padding:6px 0}
+
+.btn{display:flex;justify-content:center;align-items:center;gap:8px;width:100%;padding:17px 20px;border-radius:999px;font-size:17px;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .15s}
+.btn:active{transform:scale(.985)}
+.btn-main{background:var(--rose);color:var(--bg)}
+.btn-line{background:none;border-color:rgba(241,236,232,.28);color:var(--cream);font-weight:500}
+
+.res h2{font-family:var(--serif);font-weight:400;font-size:38px;line-height:1.05;margin:10px 0 12px}
+.res .why{font-size:17px;color:var(--soft)}
+.card{margin:22px 0 14px;padding:20px;border-radius:20px;background:var(--bg2);border:1px solid var(--line)}
+.card .k{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose)}
+.card ul{list-style:none;margin-top:12px;display:grid;gap:9px}
+.card li{font-size:16px;display:flex;gap:10px;align-items:flex-start}
+.card li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--rose);margin-top:9px}
+.next{display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border-radius:20px;background:linear-gradient(140deg,rgba(107,30,46,.55),rgba(107,30,46,.2));border:1px solid rgba(233,198,204,.22);margin-bottom:22px}
+.next .n{flex:none;font-family:var(--serif);font-style:italic;font-size:30px;line-height:1;color:var(--rose2)}
+.next b{display:block;font-size:17px;font-weight:600}
+.next p{font-size:15px;color:var(--soft);margin-top:3px}
+.next[hidden]{display:none}
+.res .acts{display:grid;gap:10px}
+.res .note{font-size:13px;color:var(--soft);text-align:center;margin-top:14px}
+.res .links{display:flex;justify-content:center;gap:22px;margin-top:18px;font-size:15px}
+.res .links a,.res .links button{color:var(--rose2);background:none;border:0;cursor:pointer;font-size:15px;border-bottom:1px solid rgba(233,198,204,.35);padding-bottom:2px}
+
+.step{display:none}
+.step.on{display:block;animation:in .45s ease}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+.cookie{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;max-width:440px;margin:0 auto;padding:18px;border-radius:18px;background:var(--bg3);border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.5);display:grid;gap:10px;font-size:13px;color:var(--soft)}
+.cookie[hidden]{display:none}
+.cookie strong{color:var(--cream);font-weight:500;font-size:14px}
+.cookie a{text-decoration:underline}
+.cookie .row{display:flex;gap:10px}
+.cookie button{font-size:13px;padding:9px 18px;border-radius:999px;cursor:pointer;border:1px solid rgba(241,236,232,.3);background:none;color:var(--cream)}
+.cookie button[data-c="aceito"]{background:var(--rose);border-color:var(--rose);color:#161A23}
+@media (prefers-reduced-motion:reduce){.step.on{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="bar-top">
+    <a href="links.html">← Voltar</a>
+    <a href="links.html" aria-label="MaweCreate"><img src="assets/logo-mawecreate.png" alt="MaweCreate" width="420" height="214"></a>
+  </div>
+
+  <div class="prog" aria-hidden="true"><i id="prog"></i></div>
+  <p class="count" id="count">Diagnóstico gratuito</p>
+
+  <section class="step intro on" id="s-intro">
+    <span class="eyebrow">Diagnóstico gratuito</span>
+    <h1>Descubra o que o seu negócio <em>precisa primeiro</em></h1>
+    <p>Nem todo negócio precisa começar pelo mesmo lugar. Responda 5 perguntas e veja qual é a sua prioridade agora.</p>
+    <ul>
+      <li>Leva cerca de 1 minuto</li>
+      <li>Sem cadastro e sem compromisso</li>
+      <li>No final você vê o que faz mais sentido para você</li>
+    </ul>
+    <button class="btn btn-main" type="button" id="start">Começar diagnóstico <span aria-hidden="true">→</span></button>
+  </section>
+
+  <div id="qs"></div>
+
+  <section class="step res" id="s-res" aria-live="polite">
+    <span class="eyebrow">Sua prioridade agora</span>
+    <h2 id="r-title"></h2>
+    <p class="why" id="r-why"></p>
+    <div class="card">
+      <span class="k">O que entra</span>
+      <ul id="r-items"></ul>
+    </div>
+    <div class="next" id="r-next" hidden>
+      <span class="n">+</span>
+      <div><b id="r-next-title"></b><p id="r-next-why"></p></div>
+    </div>
+    <div class="acts">
+      <a class="btn btn-main" id="r-wa" href="#" target="_blank" rel="noopener">Quero conversar sobre isso <span aria-hidden="true">→</span></a>
+      <a class="btn btn-line" href="projetos.html">Ver projetos que já criamos</a>
+    </div>
+    <p class="note">Suas respostas vão junto na mensagem, assim você não precisa explicar tudo de novo.</p>
+    <div class="links"><button type="button" id="redo">Refazer</button><a href="links.html">Voltar ao início</a></div>
+  </section>
+</main>
+
+<script>
+(function(){
+  var WA = '5547992088468';
+
+  /* Perguntas. Cada resposta soma pontos para os resultados (r). */
+  var Q = [
+    {id:'negocio', q:'Qual é o seu tipo de negócio?', o:[
+      ['comida','Alimentação','Restaurante, lanchonete, pizzaria, salgados, doces, marmitas',{cardapio:4}],
+      ['servico','Serviços','Clínica, salão, estética, oficina, pet shop',{one:3}],
+      ['curso','Cursos ou produtos digitais','Mentoria, curso online, e-book',{landing:4}],
+      ['loja','Loja ou comércio','Roupas, presentes, produtos em geral',{inst:2,one:1}],
+      ['autonomo','Profissional autônomo','Advogado, consultor, fotógrafo, personal',{one:2,bio:1}],
+      ['empresa','Empresa ou indústria','Atende outras empresas',{inst:3}]
+    ]},
+    {id:'objetivo', q:'Qual é o seu maior objetivo agora?', o:[
+      ['clientes','Receber mais clientes e pedidos','',{one:2,cardapio:1}],
+      ['vender','Vender um curso ou produto pela internet','',{landing:4}],
+      ['confianca','Passar mais confiança e profissionalismo','',{inst:2,google:1}],
+      ['organizar','Organizar o negócio por dentro','Clientes, agenda, financeiro',{sistema:7}]
+    ]},
+    {id:'google', q:'Seu negócio aparece no Google hoje?', h:'Pesquise o nome do seu negócio no Google e no Maps, se não souber.', o:[
+      ['nao','Não aparece','',{google:4}],
+      ['parado','Aparece, mas está incompleto ou desatualizado','Sem fotos, horário errado, poucas avaliações',{google:3}],
+      ['ok','Aparece e está completo','',{}]
+    ]},
+    {id:'site', q:'Você já tem site?', o:[
+      ['nao','Ainda não tenho','',{}],
+      ['fraco','Tenho, mas não traz clientes','',{one:1,landing:1,cardapio:1}],
+      ['bom','Tenho e funciona bem','',{one:-3,inst:-3,cardapio:-2,landing:-1,bio:-1,google:1}]
+    ]},
+    {id:'compra', q:'Como o cliente compra de você hoje?', o:[
+      ['whats','Pelo WhatsApp','',{one:1,cardapio:1}],
+      ['insta','Pelo Instagram','',{bio:3}],
+      ['presencial','Presencialmente','Na loja, no consultório ou no local',{google:2}],
+      ['app','Por aplicativo de delivery','iFood e parecidos',{cardapio:2}]
+    ]}
+  ];
+
+  /* Resultados. A ordem desta lista desempata quando dois têm a mesma pontuação. */
+  var R = {
+    cardapio:{t:'Cardápio digital com pedido', w:'O seu cliente quer ver o cardápio e pedir sem ficar perguntando preço. Com o cardápio no celular dele, o pedido já chega pronto no seu WhatsApp.', i:['Cardápio completo com fotos e preços','Pedido montado pelo cliente e enviado pronto no WhatsApp','Link para usar no Instagram, no Google e no status'], n:'Um cardápio digital para receber pedidos prontos'},
+    google:{t:'Google Meu Negócio', w:'Muita gente procura o que você vende no Google antes de comprar. O primeiro passo é o seu negócio aparecer, completo e confiável, no Google e no Maps.', i:['Perfil criado ou organizado do zero','Fotos, horários, serviços e botão de contato','Estratégia para conseguir mais avaliações'], n:'Aparecer no Google e no Maps para quem já está procurando você'},
+    one:{t:'Site para atrair clientes', w:'Um site de uma página que mostra o seu trabalho, tira as principais dúvidas e leva o cliente direto para falar com você.', i:['Página única, rápida e feita para o celular','Serviços, fotos, avaliações e localização','Botões de contato em todo o site'], n:'Um site que apresenta o seu trabalho e traz mais contatos'},
+    landing:{t:'Landing page', w:'Para vender um curso ou produto, a página precisa ter um objetivo só: levar a pessoa até a compra, sem distrações no caminho.', i:['Texto pensado para vender','Benefícios, depoimentos e perguntas frequentes','Botão direto para a compra ou inscrição'], n:'Uma página de vendas para o seu produto'},
+    inst:{t:'Site institucional', w:'Para passar confiança, o seu negócio precisa de um site completo que mostre quem vocês são, o que fazem e por que escolher vocês.', i:['Várias páginas: início, sobre, serviços e contato','Visual alinhado à sua marca','Pronto para aparecer nas buscas do Google'], n:'Um site completo que passa confiança'},
+    bio:{t:'Página de link na bio', w:'Se o seu cliente chega pelo Instagram, o primeiro passo é uma página bonita que reúne tudo o que ele precisa em um clique.', i:['Seus principais links e contatos em um lugar','Visual da sua marca','Mensagem pronta no WhatsApp para cada botão'], n:'Uma página de links profissional para o Instagram'},
+    sistema:{t:'Sistema sob medida', w:'Antes de atrair mais clientes, vale organizar a casa. Um sistema feito para o seu jeito de trabalhar tira tudo do caderno e da cabeça.', i:['Telas pensadas para a sua rotina','Funciona no celular e no computador','Resumos e relatórios do mês'], n:'Um sistema para organizar o negócio'}
+  };
+  var ORDER = ['cardapio','google','one','landing','sistema','inst','bio'];
+
+  var $ = function(id){ return document.getElementById(id); };
+  var ans = {}, cur = -1;
+
+  $('qs').innerHTML = Q.map(function(s, i){
+    return '<section class="step q" id="s-'+i+'"><h2>'+s.q+'</h2>'+(s.h?'<p class="hint">'+s.h+'</p>':'<div style="height:14px"></div>')+
+      '<div class="opts">'+s.o.map(function(o){
+        return '<button type="button" class="opt" data-q="'+s.id+'" data-v="'+o[0]+'">'+o[1]+(o[2]?'<small>'+o[2]+'</small>':'')+'</button>';
+      }).join('')+'</div><button type="button" class="back" data-back>← Voltar</button></section>';
+  }).join('');
+
+  function show(i){
+    cur = i;
+    document.querySelectorAll('.step').forEach(function(el){ el.classList.remove('on'); });
+    if (i === -1){ $('s-intro').classList.add('on'); $('prog').style.width='0'; $('count').textContent='Diagnóstico gratuito'; }
+    else if (i === Q.length){ $('s-res').classList.add('on'); $('prog').style.width='100%'; $('count').textContent='Resultado'; }
+    else {
+      $('s-'+i).classList.add('on');
+      $('prog').style.width = (i/Q.length*100)+'%';
+      $('count').textContent = 'Pergunta '+(i+1)+' de '+Q.length;
+      document.querySelectorAll('#s-'+i+' .opt').forEach(function(b){ b.classList.toggle('sel', ans[Q[i].id]===b.dataset.v); });
+    }
+    window.scrollTo(0,0);
+  }
+
+  function pick(qid, v){ return Q.filter(function(s){return s.id===qid;})[0].o.filter(function(o){return o[0]===v;})[0]; }
+
+  function result(){
+    var sc = {}; ORDER.forEach(function(k){ sc[k]=0; });
+    Q.forEach(function(s){ var o = pick(s.id, ans[s.id]); if (!o) return; for (var k in o[3]) sc[k] += o[3][k]; });
+    var rank = ORDER.slice().sort(function(a,b){ return (sc[b]-sc[a]) || (ORDER.indexOf(a)-ORDER.indexOf(b)); });
+    var first = rank[0], second = rank[1];
+    if (sc[second] < 3) second = null;
+    return {first:first, second:second};
+  }
+
+  function render(){
+    var r = result(), a = R[r.first];
+    $('r-title').textContent = a.t;
+    $('r-why').textContent = a.w;
+    $('r-items').innerHTML = a.i.map(function(x){ return '<li>'+x+'</li>'; }).join('');
+    if (r.second){
+      $('r-next').hidden = false;
+      $('r-next-title').textContent = 'Depois: '+R[r.second].t;
+      $('r-next-why').textContent = R[r.second].n+'.';
+    } else { $('r-next').hidden = true; }
+    var lines = [
+      'Olá! Fiz o diagnóstico no link da bio da MaweCreate.',
+      '',
+      'Meu negócio: '+pick('negocio',ans.negocio)[1],
+      'Objetivo: '+pick('objetivo',ans.objetivo)[1],
+      'Google: '+pick('google',ans.google)[1],
+      'Site: '+pick('site',ans.site)[1],
+      'Vendo por: '+pick('compra',ans.compra)[1].replace('Pelo ','').replace('Por ',''),
+      '',
+      'Meu resultado: '+a.t+(r.second ? ' e depois '+R[r.second].t : ''),
+      '',
+      'Quero entender como funciona.'
+    ];
+    $('r-wa').href = 'https://wa.me/'+WA+'?text='+encodeURIComponent(lines.join('\n'));
+  }
+
+  $('start').addEventListener('click', function(){ show(0); });
+  $('qs').addEventListener('click', function(e){
+    var b = e.target.closest('.opt');
+    if (b){
+      ans[b.dataset.q] = b.dataset.v;
+      b.parentNode.querySelectorAll('.opt').forEach(function(x){ x.classList.toggle('sel', x===b); });
+      setTimeout(function(){ if (cur === Q.length-1){ render(); show(Q.length); } else show(cur+1); }, 230);
+    }
+    if (e.target.closest('[data-back]')) show(cur-1);
+  });
+  $('redo').addEventListener('click', function(){ ans = {}; show(0); });
+})();
+</script>
+<script src="assets/site.js" defer></script>
+<div class="cookie" id="cookie" role="dialog" aria-label="Aviso de cookies" hidden>
+ <strong>Este site usa cookies</strong>
+ <p>Usamos cookies para entender como o site é usado e melhorar a sua experiência. Saiba mais na nossa <a href="privacidade.html">política de privacidade</a>.</p>
+ <div class="row"><button type="button" data-c="aceito">Aceitar</button><button type="button" data-c="recusado">Recusar</button></div>
+</div>
+</body>
+</html>
