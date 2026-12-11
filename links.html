@@ -91,11 +91,12 @@ img{display:block;max-width:100%}
 .sv.wide{grid-column:1/-1}
 
 /* blog */
-.blog{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.post{display:block}
-.post .cv{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
-.post b{display:block;font-weight:500;font-size:14px;line-height:1.25;margin-top:9px}
-.post small{display:block;font-size:12px;color:var(--gold2);margin-top:3px}
+.blog{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:0 18px 6px;scrollbar-width:none}
+.blog::-webkit-scrollbar{display:none}
+.post{flex:0 0 82%;scroll-snap-align:start;scroll-margin-left:18px}
+.post .cv{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;border-radius:18px;border:1px solid var(--line)}
+.post small{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin:10px 4px 0}
+.post small span{color:var(--gold2)}
 .more{display:inline-block;margin:14px 0 6px 2px;font-size:14px;color:var(--gold2);border-bottom:1px solid rgba(233,198,204,.4);padding-bottom:2px}
 .hora{text-align:center;font-size:12px;color:var(--soft);margin-top:2px}
 
@@ -151,13 +152,13 @@ footer a:hover{color:var(--gold2)}
 
   <div class="lbl">Serviços</div>
   <div class="grid">
-    <a class="sv wide" href="criacao-de-sites.html"><b>Sites</b><small>One page e institucional para o seu negócio ser encontrado e passar confiança</small></a>
-    <a class="sv" href="criacao-de-sites.html#tipos"><b>Landing page</b><small>Página para vender um produto, curso ou serviço</small></a>
-    <a class="sv" href="https://wa.me/5547992088468?text=Ol%C3%A1!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20saber%20sobre%20o%20card%C3%A1pio%20digital." target="_blank" rel="noopener"><b>Cardápio digital</b><small>Seu cardápio no celular do cliente, com pedido pelo WhatsApp</small></a>
-    <a class="sv" href="google-meu-negocio.html"><b>Google Meu Negócio</b><small>Apareça no Google e no Maps</small></a>
-    <a class="sv" href="criacao-de-sites.html#tipos"><b>Link na bio</b><small>Uma página com seus links, como esta</small></a>
-    <a class="sv" href="social-media.html"><b>Social Media</b><small>Instagram organizado e conteúdo</small></a>
-    <a class="sv" href="sistemas-personalizados.html"><b>Sistemas</b><small>Gestão e organização sob medida</small></a>
+    <a class="sv wide" href="criacao-de-sites.html"><small>One page e institucional para o seu negócio ser encontrado e passar confiança<span>Ler artigo →</span></small></a>
+    <a class="sv" href="criacao-de-sites.html#tipos"><small>Página para vender um produto, curso ou serviço<span>Ler artigo →</span></small></a>
+    <a class="sv" href="https://wa.me/5547992088468?text=Ol%C3%A1!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20saber%20sobre%20o%20card%C3%A1pio%20digital." target="_blank" rel="noopener"><small>Seu cardápio no celular do cliente, com pedido pelo WhatsApp<span>Ler artigo →</span></small></a>
+    <a class="sv" href="google-meu-negocio.html"><small>Apareça no Google e no Maps<span>Ler artigo →</span></small></a>
+    <a class="sv" href="criacao-de-sites.html#tipos"><small>Uma página com seus links, como esta<span>Ler artigo →</span></small></a>
+    <a class="sv" href="social-media.html"><small>Instagram organizado e conteúdo<span>Ler artigo →</span></small></a>
+    <a class="sv" href="sistemas-personalizados.html"><small>Gestão e organização sob medida<span>Ler artigo →</span></small></a>
   </div>
 
   <div class="lbl">Fale conosco</div>
@@ -174,10 +175,11 @@ footer a:hover{color:var(--gold2)}
   <p class="hora">Atendimento de segunda a sexta, das 9h às 18h</p>
 
   <div class="lbl">Mais da MaweCreate</div>
+  <p class="hora" style="text-align:left;margin:-4px 0 12px 4px">Arraste para o lado e veja os artigos do blog</p>
   <div class="blog">
-    <a class="post" href="blog-one-page-landing-page-ou-institucional.html"><img class="cv" src="assets/blog/capa-qual-site.webp" alt="Qual site escolher?" width="677" height="546" loading="lazy"><b>Qual site escolher</b><small>Sites</small></a>
-    <a class="post" href="blog-quanto-custa-um-site.html"><img class="cv" src="assets/blog/capa-quanto-custa.webp" alt="Quanto custa um site?" width="691" height="546" loading="lazy"><b>Quanto custa um site</b><small>Sites</small></a>
-    <a class="post" href="blog-como-aparecer-no-google-maps.html"><img class="cv" src="assets/blog/capa-google-maps.webp" alt="Sua empresa no mapa" width="677" height="546" loading="lazy"><b>Sua empresa no mapa</b><small>Google Meu Negócio</small></a>
+    <a class="post" href="blog-one-page-landing-page-ou-institucional.html"><img class="cv" src="assets/blog/capa-qual-site.webp" alt="Qual site escolher?" width="1000" height="800" loading="lazy"><small>Sites<span>Ler artigo →</span></small></a>
+    <a class="post" href="blog-quanto-custa-um-site.html"><img class="cv" src="assets/blog/capa-quanto-custa.webp" alt="Quanto custa um site?" width="1000" height="800" loading="lazy"><small>Sites<span>Ler artigo →</span></small></a>
+    <a class="post" href="blog-como-aparecer-no-google-maps.html"><img class="cv" src="assets/blog/capa-google-maps.webp" alt="Sua empresa no mapa" width="1000" height="800" loading="lazy"><small>Google Meu Negócio<span>Ler artigo →</span></small></a>
   </div>
   <a class="more" href="blog.html">Ver todos os artigos →</a>
 

@@ -256,6 +256,8 @@ footer a:hover{color:var(--ink)}
 .posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:22px}
 .post{display:grid;gap:12px;align-content:start;padding:30px;border-radius:22px;background:#fff;border:1px solid var(--cream2);text-decoration:none;color:var(--dark);transition:transform .2s}
 .post:hover{transform:translateY(-3px)}
+.post{overflow:hidden}
+.post-cv{display:block;width:calc(100% + 60px);max-width:none;height:auto;aspect-ratio:5/4;object-fit:cover;margin:-30px -30px 8px}
 .post h2{font-size:24px}
 .post p{color:var(--dmute);font-size:15px}
 .tag{justify-self:start;font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--cream2)}
