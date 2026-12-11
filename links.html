@@ -66,7 +66,7 @@ img{display:block;max-width:100%}
 .proj b{font-weight:500;font-size:16px}
 .proj .top span{font-size:13px;color:var(--gold2)}
 .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.strip img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line)}
+.strip img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line)}
 
 /* títulos de grupo */
 .lbl{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin:26px 0 12px 4px}
@@ -91,12 +91,11 @@ img{display:block;max-width:100%}
 .sv.wide{grid-column:1/-1}
 
 /* blog */
-.blog{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:0 18px 6px;scrollbar-width:none}
-.blog::-webkit-scrollbar{display:none}
-.post{flex:0 0 82%;scroll-snap-align:start;scroll-margin-left:18px}
-.post .cv{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;border-radius:18px;border:1px solid var(--line)}
-.post small{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin:10px 4px 0}
-.post small span{color:var(--gold2)}
+.blog{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.post{display:block}
+.post .cv{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
+.post b{display:block;font-weight:500;font-size:14px;line-height:1.25;margin-top:9px}
+.post small{display:block;font-size:12px;color:var(--gold2);margin-top:3px}
 .more{display:inline-block;margin:14px 0 6px 2px;font-size:14px;color:var(--gold2);border-bottom:1px solid rgba(233,198,204,.4);padding-bottom:2px}
 .hora{text-align:center;font-size:12px;color:var(--soft);margin-top:2px}
 
@@ -143,10 +142,10 @@ footer a:hover{color:var(--gold2)}
   <a class="proj in" style="animation-delay:.14s" href="projetos.html">
     <div class="top"><b>Ver nossos projetos</b><span>Abrir portfólio →</span></div>
     <div class="strip">
-      <img src="assets/projetos/house-1.webp" alt="Site The House" loading="lazy">
-      <img src="assets/projetos/leci-1.webp" alt="Site Leci Salgados" loading="lazy">
-      <img src="assets/projetos/jake-1.webp" alt="Site Jakeline Cuco" loading="lazy">
-      <img src="assets/projetos/brasa-1.webp" alt="Site Brasa Bruta" loading="lazy">
+      <img src="assets/projetos/capas/house.webp" alt="Site The House" width="600" height="800" loading="lazy">
+      <img src="assets/projetos/capas/leci.webp" alt="Site Leci Salgados" width="600" height="800" loading="lazy">
+      <img src="assets/projetos/capas/jakeline.webp" alt="Site Jakeline Cuco" width="600" height="800" loading="lazy">
+      <img src="assets/projetos/capas/valente.webp" alt="Site Valente Advocacia" width="600" height="800" loading="lazy">
     </div>
   </a>
 
@@ -175,11 +174,10 @@ footer a:hover{color:var(--gold2)}
   <p class="hora">Atendimento de segunda a sexta, das 9h às 18h</p>
 
   <div class="lbl">Mais da MaweCreate</div>
-  <p class="hora" style="text-align:left;margin:-4px 0 12px 4px">Arraste para o lado e veja os artigos do blog</p>
   <div class="blog">
-    <a class="post" href="blog-one-page-landing-page-ou-institucional.html"><img class="cv" src="assets/blog/capa-qual-site.webp" alt="Qual site escolher?" width="1000" height="800" loading="lazy"></a>
-    <a class="post" href="blog-quanto-custa-um-site.html"><img class="cv" src="assets/blog/capa-quanto-custa.webp" alt="Quanto custa um site?" width="1000" height="800" loading="lazy"></a>
-    <a class="post" href="blog-como-aparecer-no-google-maps.html"><img class="cv" src="assets/blog/capa-google-maps.webp" alt="Sua empresa no mapa" width="1000" height="800" loading="lazy"></a>
+    <a class="post" href="blog-one-page-landing-page-ou-institucional.html"><img class="cv" src="assets/blog/capa-qual-site.webp" alt="Qual site escolher?" width="1000" height="800" loading="lazy"><b>Qual site escolher</b><small>Sites</small></a>
+    <a class="post" href="blog-quanto-custa-um-site.html"><img class="cv" src="assets/blog/capa-quanto-custa.webp" alt="Quanto custa um site?" width="1000" height="800" loading="lazy"><b>Quanto custa um site</b><small>Sites</small></a>
+    <a class="post" href="blog-como-aparecer-no-google-maps.html"><img class="cv" src="assets/blog/capa-google-maps.webp" alt="Sua empresa no mapa" width="1000" height="800" loading="lazy"><b>Sua empresa no mapa</b><small>Google Meu Negócio</small></a>
   </div>
   <a class="more" href="blog.html">Ver todos os artigos →</a>
 
