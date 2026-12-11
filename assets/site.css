@@ -351,3 +351,7 @@ html.js .rv.is-in{opacity:1;transform:none}
  html.js .rv,.hero h1 .wd,.hero .eyebrow,.hero .lead,.hero .ctas,.hero .tags,.hero .stage{opacity:1!important;transform:none!important}
  .hero h1 .serif::after{transform:none}
 }
+
+.article-cover{display:block;width:min(1100px,calc(100% - 2*max(5vw,16px)));margin:0 auto clamp(28px,4vw,48px);border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(22,26,35,.45)}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover}
+@media (min-width:800px){.article-cover img{aspect-ratio:16/8}}
