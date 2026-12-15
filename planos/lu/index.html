@@ -199,6 +199,17 @@ footer strong{color:var(--tinta)}
       </div>
     </div>
 
+    <div class="q" data-pergunta="Quem quer atrair" data-tipo="multi">
+      <b>Quem você mais quer atrair?</b>
+      <small>Pode marcar mais de uma</small>
+      <div class="chips">
+        <label class="chip"><input type="checkbox" value="Clientes para atendimento"><span>Clientes para atendimento</span></label>
+        <label class="chip"><input type="checkbox" value="Alunas para os cursos"><span>Alunas para os cursos</span></label>
+        <label class="chip"><input type="checkbox" value="Profissionais da área"><span>Profissionais da área</span></label>
+        <label class="chip"><input type="checkbox" value="Clientes de outras cidades"><span>Clientes de outras cidades</span></label>
+      </div>
+    </div>
+
     <div class="q">
       <b>Quer me contar mais alguma coisa?</b>
       <small>Opcional</small>
@@ -215,7 +226,7 @@ footer strong{color:var(--tinta)}
 
 <div class="barra">
   <div class="wrap">
-    <div class="total"><small>Respondidas</small><b id="cont">0 de 9</b></div>
+    <div class="total"><small>Respondidas</small><b id="cont">0 de 10</b></div>
     <button class="btn" id="enviar" disabled>Enviar respostas</button>
   </div>
 </div>
@@ -234,7 +245,7 @@ function txt(id){return document.getElementById(id).value.trim()}
 function contar(){
   let n=blocos.filter(q=>marcados(q).length).length;
   textos.forEach(([,id])=>{if(txt(id))n++});
-  document.getElementById("cont").textContent=n+" de 9";
+  document.getElementById("cont").textContent=n+" de 10";
   document.getElementById("enviar").disabled=n===0;
 }
 document.querySelectorAll("input,textarea").forEach(i=>{i.addEventListener("change",contar);i.addEventListener("input",contar)});
