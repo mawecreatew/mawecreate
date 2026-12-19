@@ -14,14 +14,14 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <meta property="og:image" content="https://mawecreate.com.br/assets/projetos/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#161A23">
+<meta name="theme-color" content="#FCF9F7">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#161A23; --bg2:#1F2430; --line:rgba(241,236,232,.12);
-  --cream:#F1ECE8; --soft:rgba(241,236,232,.68); --gold:#E9C6CC; --gold2:#F3DCE0;
+  --bg:#FCF9F7; --bg2:#fff; --line:#EEE2DE;
+  --cream:#3A2D30; --soft:#716367; --gold:#A65A64; --gold2:#934D57;
   --serif:'Instrument Serif',Georgia,serif; --sans:'Instrument Sans',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -32,7 +32,7 @@ img{display:block;max-width:100%}
 .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 
 /* topo */
-.top{position:sticky;top:0;z-index:20;background:rgba(22,26,35,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:20;background:rgba(252,249,247,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:12px}
 .brand img{width:auto;height:38px}
@@ -45,9 +45,9 @@ img{display:block;max-width:100%}
 .brand .wm i{font-style:normal;height:1px;background:var(--gold);margin:5px 0}
 .brand .wm span{color:var(--gold);letter-spacing:.32em;font-size:10px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sans);font-size:14px;font-weight:400;letter-spacing:.04em;border-radius:999px;padding:12px 22px;transition:.25s;cursor:pointer;border:1px solid transparent;white-space:nowrap}
-.btn-gold{background:var(--gold);color:#161A23}
+.btn-gold{background:var(--gold);color:#fff}
 .btn-gold:hover{background:var(--gold2)}
-.btn-line{border-color:rgba(241,236,232,.3);color:var(--cream);background:none}
+.btn-line{border-color:rgba(58,45,48,.3);color:var(--cream);background:none}
 .btn-line:hover{border-color:var(--cream)}
 .top .btn{padding:9px 18px;font-size:13px}
 
@@ -58,9 +58,9 @@ img{display:block;max-width:100%}
 .hero h1 em{color:var(--gold);font-style:italic}
 .hero p{color:var(--soft);max-width:520px;margin:0 auto;font-size:17px}
 .filters{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:36px}
-.chip{background:none;border:1px solid var(--line);color:var(--soft);font-family:var(--sans);font-size:14px;padding:8px 18px;border-radius:999px;cursor:pointer;transition:.2s}
-.chip:hover{color:var(--cream);border-color:rgba(241,236,232,.35)}
-.chip.on{background:var(--cream);color:var(--bg);border-color:var(--cream)}
+.chip{background:#fff;border:1px solid var(--line);color:var(--soft);font-family:var(--sans);font-size:14px;padding:8px 18px;border-radius:999px;cursor:pointer;transition:.2s}
+.chip:hover{color:var(--cream);border-color:rgba(58,45,48,.35)}
+.chip.on{background:var(--gold);color:#fff;border-color:var(--gold)}
 
 /* seções */
 .sec{padding:48px 0}
@@ -76,7 +76,7 @@ img{display:block;max-width:100%}
 .duo .phone{aspect-ratio:9/16}
 .duo .phone:nth-child(2){margin-top:36px}
 .case:nth-child(even) > :first-child{order:2}
-.case .shot{border-radius:14px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:#0f1a14}
+.case .shot{border-radius:14px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:#EEE2DE}
 .case .shot img{width:100%;transition:transform .6s}
 .case .shot:hover img{transform:scale(1.02)}
 .tag{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
@@ -90,19 +90,19 @@ img{display:block;max-width:100%}
 /* grade conceito */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:28px}
 .card{display:flex;flex-direction:column}
-.phone{position:relative;aspect-ratio:9/15;border-radius:28px;overflow:hidden;border:1px solid rgba(241,236,232,.16);background:#141821;cursor:zoom-in;box-shadow:0 24px 50px -28px rgba(0,0,0,.8)}
+.phone{position:relative;aspect-ratio:9/15;border-radius:28px;overflow:hidden;border:1px solid rgba(58,45,48,.16);background:#EEE2DE;cursor:zoom-in;box-shadow:0 24px 50px -28px rgba(90,50,55,.5)}
 .phone img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s}
 .card:hover .phone img{transform:scale(1.03)}
 .phone.live{cursor:pointer;display:block}
-.phone.live iframe{position:absolute;top:0;left:0;width:390px;height:650px;border:0;transform-origin:0 0;pointer-events:none;background:#141821}
-.phone .ver{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(22,26,35,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:var(--cream);font-size:12px;letter-spacing:.08em;padding:7px 14px;border-radius:999px;white-space:nowrap}
+.phone.live iframe{position:absolute;top:0;left:0;width:390px;height:650px;border:0;transform-origin:0 0;pointer-events:none;background:#EEE2DE}
+.phone .ver{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(58,45,48,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;font-size:12px;letter-spacing:.08em;padding:7px 14px;border-radius:999px;white-space:nowrap}
 .card .tag{margin-top:20px}
 .card h3{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.1;margin:6px 0 8px}
 .card p{color:var(--soft);font-size:15px;margin-bottom:18px;flex:1}
 .card .actions .btn{padding:10px 18px;font-size:13px}
 
 /* cta */
-.cta{margin:40px auto 0;text-align:center;padding:64px 24px;border:1px solid var(--line);border-radius:26px;background:radial-gradient(120% 140% at 50% 0%,rgba(233,198,204,.16),transparent 60%)}
+.cta{margin:40px auto 0;text-align:center;padding:64px 24px;border:1px solid var(--line);border-radius:26px;background:radial-gradient(120% 140% at 50% 0%,rgba(166,90,100,.16),transparent 60%)}
 .cta h2{font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,52px);line-height:1.05;max-width:16ch;margin:14px auto 16px}
 .cta h2 em{color:var(--gold)}
 .cta p{color:var(--soft);max-width:460px;margin:0 auto 28px}
@@ -111,11 +111,11 @@ footer .slogan{font-family:var(--serif);font-style:italic;font-size:22px;color:v
 footer a:hover{color:var(--gold)}
 
 /* galeria */
-.lb{position:fixed;inset:0;z-index:50;background:#11141B;display:flex;flex-direction:column;opacity:0;pointer-events:none;transition:opacity .25s}
+.lb{position:fixed;inset:0;z-index:50;background:#FCF9F7;display:flex;flex-direction:column;opacity:0;pointer-events:none;transition:opacity .25s}
 .lb.open{opacity:1;pointer-events:auto}
 .lb-top{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;gap:12px}
 .lb-top strong{font-family:var(--serif);font-weight:500;font-size:24px}
-.lb-close{background:none;border:1px solid rgba(241,236,232,.3);color:var(--cream);width:42px;height:42px;border-radius:50%;font-size:20px;cursor:pointer;flex:none}
+.lb-close{background:none;border:1px solid rgba(58,45,48,.3);color:var(--cream);width:42px;height:42px;border-radius:50%;font-size:20px;cursor:pointer;flex:none}
 .track{flex:1;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 20px 20px;align-items:center;scrollbar-width:none}
 .track::-webkit-scrollbar{display:none}
 .track img{scroll-snap-align:center;flex:none;max-height:100%;border-radius:18px;border:1px solid var(--line);object-fit:contain}
@@ -123,9 +123,9 @@ footer a:hover{color:var(--gold)}
 .track.desk img{width:min(92vw,1100px);height:auto}
 .lb-bottom{display:flex;align-items:center;justify-content:center;gap:16px;padding:0 20px 24px}
 .dots{display:flex;gap:7px}
-.dots span{width:7px;height:7px;border-radius:50%;background:rgba(241,236,232,.25);transition:.2s}
+.dots span{width:7px;height:7px;border-radius:50%;background:rgba(58,45,48,.25);transition:.2s}
 .dots span.on{background:var(--gold);width:20px;border-radius:4px}
-.arrow{background:none;border:1px solid rgba(241,236,232,.3);color:var(--cream);width:42px;height:42px;border-radius:50%;cursor:pointer;font-size:18px}
+.arrow{background:none;border:1px solid rgba(58,45,48,.3);color:var(--cream);width:42px;height:42px;border-radius:50%;cursor:pointer;font-size:18px}
 
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
 .reveal.in{opacity:1;transform:none}
@@ -143,6 +143,9 @@ footer a:hover{color:var(--gold)}
   .card .actions .btn{width:100%}
   .phone{border-radius:20px}
   .arrow{display:none}
+  .filters{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin-inline:-20px;padding:4px 20px;scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+  .chip{flex:none;min-height:44px}
 }
 @media (max-width:420px){
   .grid{grid-template-columns:1fr}
@@ -153,7 +156,7 @@ footer a:hover{color:var(--gold)}
   .card .actions .btn{width:auto;flex:1}
 }
 /* cookies */
-.cookie{position:fixed;left:16px;bottom:16px;z-index:40;width:min(440px,calc(100% - 32px));padding:20px;border-radius:18px;background:var(--bg2);border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.5);display:grid;gap:12px;font-size:14px;color:var(--soft)}
+.cookie{position:fixed;left:16px;bottom:16px;z-index:40;width:min(440px,calc(100% - 32px));padding:20px;border-radius:18px;background:var(--bg2);border:1px solid var(--line);box-shadow:0 20px 50px rgba(90,50,55,.28);display:grid;gap:12px;font-size:14px;color:var(--soft)}
 .cookie[hidden]{display:none}
 .cookie strong{color:var(--cream);font-weight:500}
 .cookie a{text-decoration:underline}
@@ -178,11 +181,16 @@ footer a:hover{color:var(--gold)}
     <span class="eyebrow">Portfólio MaweCreate</span>
     <h1>Projetos feitos para <em>vender.</em></h1>
     <p>Sites, cardápios digitais e sistemas criados pela MaweCreate. Abra cada projeto, navegue como um cliente e imagine o seu negócio aqui.</p>
-    <div class="filters" role="tablist" aria-label="Filtrar projetos">
+    <div class="filters" role="group" aria-label="Filtrar projetos por ramo">
       <button class="chip on" data-f="todos">Todos</button>
-      <button class="chip" data-f="site">Sites</button>
-      <button class="chip" data-f="cardapio">Cardápios</button>
-      <button class="chip" data-f="sistema">Sistemas</button>
+      <button class="chip" data-f="Hamburgueria e lanches">Hamburgueria e lanches</button>
+      <button class="chip" data-f="Doces e salgados">Doces e salgados</button>
+      <button class="chip" data-f="Padaria e café">Padaria e café</button>
+      <button class="chip" data-f="Massoterapia">Massoterapia</button>
+      <button class="chip" data-f="Advocacia">Advocacia</button>
+      <button class="chip" data-f="Pet shop">Pet shop</button>
+      <button class="chip" data-f="Estética automotiva">Estética automotiva</button>
+      <button class="chip" data-f="Sistemas">Sistemas</button>
     </div>
   </section>
 
@@ -230,11 +238,12 @@ footer a:hover{color:var(--gold)}
 <script>
 const IMG = 'assets/projetos/';
 
-/* Para adicionar um projeto, copie um bloco e troque os dados. */
+/* Para adicionar um projeto, copie um bloco e troque os dados.
+   O tipo precisa ser igual ao data-f de um dos botões de categoria. */
 const clientes = [
   {
     nome: 'The House',
-    tipo: 'cardapio',
+    tipo: 'Hamburgueria e lanches',
     tag: 'Hamburgueria e pizzaria · Site com cardápio',
     problema: 'Uma casa com clientes fiéis e ótimas avaliações, mas sem um lugar próprio para mostrar o cardápio e receber pedidos.',
     solucao: 'Site com cardápio por categoria, avaliações do Google em destaque e pedido em um toque. Seguimos cuidando do site e do Google todo mês.',
@@ -243,7 +252,7 @@ const clientes = [
   },
   {
     nome: 'Leci Salgados',
-    tipo: 'cardapio',
+    tipo: 'Doces e salgados',
     tag: 'Salgados de festa · Site, Google e Instagram',
     problema: 'Mais de 10 anos fazendo salgados de festa, mas quem procurava no Google não encontrava.',
     solucao: 'Perfil no Google criado do zero, Instagram organizado e um site onde o cliente monta o pedido por cento e manda tudo pronto no WhatsApp da Leci.',
@@ -252,7 +261,7 @@ const clientes = [
   },
   {
     nome: 'Jakeline Cuco',
-    tipo: 'site',
+    tipo: 'Massoterapia',
     tag: 'Massoterapia · Identidade visual e site',
     problema: 'Muitos tratamentos diferentes e clientes em dúvida sobre qual escolher.',
     solucao: 'Identidade visual própria e um site que organiza os serviços pelo objetivo do cliente, com preços claros e agendamento pelo WhatsApp.',
@@ -261,7 +270,7 @@ const clientes = [
   },
   {
     nome: 'Sistema de Treinos',
-    tipo: 'sistema',
+    tipo: 'Sistemas',
     tag: 'Sistema web · Professor de futebol',
     problema: 'Treinos, turmas e anotações dos atletas espalhados em cadernos e conversas.',
     solucao: 'Um sistema sob medida com semana de treinos, banco de treinos, campo tático e acompanhamento mensal de cada atleta.',
@@ -274,8 +283,16 @@ const clientes = [
 
 const conceito = [
   {
+    nome: 'Essência',
+    tipo: 'Massoterapia',
+    tag: 'Massoterapia e cursos · Site institucional',
+    texto: 'Oito páginas para quem atende e também forma outros profissionais, com uma área só para o pós-cirúrgico.',
+    link: 'https://essenciamassoterapia.vercel.app/',
+    telas: ['essencia-1.webp','essencia-2.webp','essencia-3.webp','essencia-4.webp','essencia-5.webp','essencia-6.webp']
+  },
+  {
     nome: 'Valente Advocacia',
-    tipo: 'site',
+    tipo: 'Advocacia',
     tag: 'Advocacia · Site institucional',
     texto: 'Direção de arte editorial, animações sob medida e contato direto pelo WhatsApp.',
     link: 'https://valenteadv.vercel.app/',
@@ -283,7 +300,7 @@ const conceito = [
   },
   {
     nome: 'Brasa Bruta',
-    tipo: 'cardapio',
+    tipo: 'Hamburgueria e lanches',
     tag: 'Hamburgueria · Cardápio com sacola',
     texto: 'O cliente monta o pedido, vê o total e envia tudo pronto no WhatsApp.',
     link: 'https://brasabruta.vercel.app/',
@@ -291,7 +308,7 @@ const conceito = [
   },
   {
     nome: 'Dona Nena',
-    tipo: 'cardapio',
+    tipo: 'Doces e salgados',
     tag: 'Salgados e doces · Site de encomendas',
     texto: 'Cardápio por cento, passo a passo da encomenda e pedido direto no WhatsApp.',
     link: 'https://donanena.vercel.app/',
@@ -299,7 +316,7 @@ const conceito = [
   },
   {
     nome: 'Dona Framboesa',
-    tipo: 'cardapio',
+    tipo: 'Doces e salgados',
     tag: 'Doceria artesanal · Site com cardápio',
     texto: 'Vitrine de bolos, tortas e docinhos por categoria, com o bolo do mês em destaque.',
     link: 'https://donaframboesa.vercel.app/',
@@ -307,7 +324,7 @@ const conceito = [
   },
   {
     nome: 'Miolo',
-    tipo: 'cardapio',
+    tipo: 'Padaria e café',
     tag: 'Padaria sem glúten · Site com cardápio e encomendas',
     texto: 'Cardápio por categoria, encomenda de tortas e montagem de cestas com pedido pronto no WhatsApp.',
     link: 'https://miolodemo.vercel.app/',
@@ -315,7 +332,7 @@ const conceito = [
   },
   {
     nome: 'Maré Pet',
-    tipo: 'site',
+    tipo: 'Pet shop',
     tag: 'Pet shop e clínica veterinária · Site com animações',
     texto: 'Serviços, manejo positivo, galeria do espaço e agendamento direto pelo WhatsApp, com animações que encantam.',
     link: 'https://marepet-demo.vercel.app/',
@@ -323,7 +340,7 @@ const conceito = [
   },
   {
     nome: 'DW Prime',
-    tipo: 'site',
+    tipo: 'Estética automotiva',
     tag: 'Estética automotiva · Site one page',
     texto: 'Visual premium, galeria de trabalhos e atendimento direto pelo WhatsApp.',
     link: 'https://dwesteticaautomativa.vercel.app/',
