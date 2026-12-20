@@ -1,8 +1,8 @@
 /* IDENTIDADE "PORTA ABERTA" (dez/2026): o site é uma rua tranquila e a Mawe abre a porta.
-   CORES névoa (parede), cal (porta), vinho (toldo e placa), luz (abajur, só em detalhes)
+   CORES café (parede na sombra), cal e areia (pedra ao sol), vinho (toldo e placa), luz (fim de tarde)
    LETRAS Fraunces nos títulos e no logo, Instrument Sans no texto
    FOTOS a casa da Mawe é charmosa e sempre bem cuidada: nada de parede gasta, mancha ou abandono */
-:root{color-scheme:light;--nevoa:#b3c0c4;--nevoa2:#dfe6e7;--cal:#fbf7f0;--vinho:#6b1e2e;--luz:#e8b673;--noite:#1d2533;--bg:#fbf7f0;--bg2:#fff;--line:rgba(107,30,46,.18);--ink:#33262a;--mute:#65565a;--gold:#6b1e2e;--gold2:#6b1e2e;--cream:#fbf7f0;--cream2:#e6ddd3;--dark:#33262a;--dmute:#65565a}
+:root{color-scheme:light;--nevoa:#e9d6bd;--nevoa2:#f1e4d1;--cal:#fbf5ea;--vinho:#6b1e2e;--luz:#eab566;--noite:#1f120b;--cafe:#24160e;--bg:#fbf5ea;--bg2:#fffdf8;--line:rgba(90,45,25,.2);--ink:#2e1d15;--mute:#6b5447;--gold:#6b1e2e;--gold2:#6b1e2e;--cream:#fbf5ea;--cream2:#ead9c4;--dark:#2e1d15;--dmute:#6b5447}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Instrument Sans,system-ui,sans-serif;overflow-x:clip}
@@ -478,3 +478,30 @@ html.js .rv{transform:translateY(18px)}
 }
 .hero .wrap.svhero,.hero .wrap.article-head{max-width:calc(1240px + 2*max(5vw,16px))}
 @media(max-width:640px){body:has(.wiz) .wa{display:none}}
+
+/* ===== fim de tarde (dez/2026) ===== */
+.light .card,.card,.opt,.post,.case,.case2{background:#fffdf8}
+.top{background:rgba(31,18,11,.95);border-color:#fbf5ea1f}
+nav a,.ddb{color:#f6eadb;font-weight:500}nav a:hover,.ddb:hover,.dd.open .ddb{color:var(--luz)}
+nav>a[aria-current]{color:var(--luz);box-shadow:0 8px 0 -6px var(--luz)}
+.top .brand .wm,.top .brand .wm small{color:var(--cal)}
+.menu{color:var(--cal);border-color:#fbf5ea66}
+.top .btn-line{color:var(--cal);border-color:#fbf5eacc;gap:10px}.top .btn-line:hover{background:var(--cal);color:var(--vinho)}
+.top .btn-line svg{width:21px;height:21px}
+.ddm{background:#2b1a11;border-color:#fbf5ea26}.ddm b{color:var(--cal)}.ddm small{color:#dcc7b1}.ddm a:hover{background:#fbf5ea14}
+.hero{background:radial-gradient(90% 120% at 88% 30%,#6a3a1c 0,#3a2214 38%,var(--noite) 78%)}
+.hero h1,.svhero h1,.article-head h1{color:var(--cal)}
+.hero .lead,.hero .meta,.article-head .meta{color:#ecdcc8}.hero .eyebrow,.hero .back{color:var(--luz)}
+.hero .eyebrow{font-size:14px;letter-spacing:.32em;text-transform:uppercase;font-weight:500}
+.hero .btn-gold{background:var(--vinho);border-color:var(--vinho)}.hero .btn-gold:hover{background:#842839}
+.hero .btn-line{color:var(--cal);border-color:#fbf5eab3}
+.hero .arco{border-color:#f3e4cd}
+.arco.fundo{background:#e9ddd0}.arco.fundo img{filter:sepia(.22) saturate(1.1)}
+.simcta{background:var(--vinho);color:var(--cal)}.simcta h2{color:var(--cal)}.simcta .lead{color:#f3e0d4}.simcta .btn-gold,.light .simcta .btn-gold{background:var(--cal);color:var(--vinho);border-color:var(--cal)}
+footer{background:var(--noite)}footer h4{color:var(--luz)}footer .copy{border-color:#fbf5ea2b}
+.badge,.tag{background:#f1e0c8}
+.filters button{background:#fffdf8;border-color:#d9c2a6}
+.choices label,.fields input{background:#fffdf8;border-color:#d9c2a6}
+@media(max-width:900px){.top.open nav{background:var(--noite);border-color:#fbf5ea26}.top.open nav a,.top.open nav .dd{border-color:#fbf5ea22}.top.open .ddb,.top.open .navcta{color:var(--luz)}}
+.hero .wrap.article-head{grid-template-columns:minmax(0,1fr)}.article-head h1,.article-head .lead{max-width:820px}
+.article .cta-box p{color:#f3e0d4}.article .cta-box a{color:var(--cal)}.article .cta-box a.btn-gold{color:var(--vinho)}
