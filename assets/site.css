@@ -524,3 +524,15 @@ nav>a[aria-current]{color:var(--vinho);box-shadow:0 8px 0 -6px var(--vinho)}
 footer{background:#f1e4d1;color:var(--ink);border-top:1px solid var(--line)}
 footer a,footer .mute,footer .copy,footer .brand .wm,footer .brand .wm small{color:var(--ink)}
 footer h4{color:var(--vinho)}footer a:hover{color:var(--vinho)}footer .copy{border-color:var(--line)}
+
+/* ===== rodapé mais enxuto (21/dez/2026) ===== */
+footer{padding:36px max(5vw,16px) 22px}
+footer .wrap{gap:22px 28px}
+footer .mute{margin-top:10px!important;font-size:13.5px!important;max-width:30ch!important;line-height:1.5}
+footer h4{margin:0 0 8px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+footer ul{gap:2px;font-size:14px!important}
+footer ul a{padding:3px 0}
+footer .copy{margin-top:22px;padding-top:14px;font-size:12px}
+footer .copy a[href="privacidade.html"]{display:none}
+@media(max-width:900px){footer .wrap{grid-template-columns:1fr 1fr!important;gap:20px 18px}footer .wrap>:first-child{grid-column:1/-1}footer .wrap>:last-child{grid-column:auto}}
+@media(max-width:420px){footer .wrap>:last-child{grid-column:1/-1}}
