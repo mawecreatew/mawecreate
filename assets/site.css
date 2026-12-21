@@ -536,3 +536,7 @@ footer .copy{margin-top:22px;padding-top:14px;font-size:12px}
 footer .copy a[href="privacidade.html"]{display:none}
 @media(max-width:900px){footer .wrap{grid-template-columns:1fr 1fr!important;gap:20px 18px}footer .wrap>:first-child{grid-column:1/-1}footer .wrap>:last-child{grid-column:auto}}
 @media(max-width:420px){footer .wrap>:last-child{grid-column:1/-1}}
+
+/* ===== cenas: transição entre seções ===== */
+html.cenas .palco{position:relative;backface-visibility:hidden}
+html.cenas body{background:#e9d6bd}

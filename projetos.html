@@ -442,6 +442,7 @@ document.addEventListener('keydown', e => {
 const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }), {threshold:.12});
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 </script>
+<script src="assets/cenas.js" defer></script>
 <script src="assets/site.js" defer></script>
 <div class="cookie" id="cookie" role="dialog" aria-label="Aviso de cookies" hidden>
  <strong>Este site usa cookies</strong>
