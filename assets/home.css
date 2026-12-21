@@ -76,3 +76,7 @@
 .combinado dt{font:400 clamp(26px,2.6vw,34px)/1.15 Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100,'opsz' 144;letter-spacing:-.02em;color:#ffe2b4}
 .combinado dd{margin:8px 0 0;font-size:18px;color:#f0e1cf;max-width:28em}
 @media(min-width:900px){.combinado dl{grid-template-columns:repeat(3,1fr);column-gap:40px}}
+
+.frase-cta{display:inline-flex;align-items:center;gap:14px;color:var(--cal);text-decoration:none;font-weight:600;font-size:18px;padding:12px 0;white-space:nowrap}
+.frase-cta svg{transition:transform .3s}.frase-cta:hover{color:var(--luz)}.frase-cta:hover svg{transform:translateX(6px)}
+@media not all and (min-width:760px) and (min-aspect-ratio:13/10){.frase-cta{font-size:17px;text-shadow:0 1px 12px #170d08}}
