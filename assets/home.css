@@ -210,3 +210,8 @@
 @media(min-width:1000px){.solucoes{padding-bottom:clamp(56px,6vw,90px)}.so{grid-template-columns:.72fr 1.28fr;padding-bottom:0}.cena-sol{width:min(40%,600px)}.sc p{max-width:44ch}}
 @media(min-width:1000px){.so{align-items:center}}
 @media(max-width:999px){.solucoes{padding-bottom:clamp(56px,8vw,90px)}}
+/* gravações de tela dentro do celular */
+.cel{aspect-ratio:9/18}
+.tela video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;opacity:0;transition:opacity .6s;background:#000}
+.tela video.on{opacity:1}
+.cel:has(video.on) .ilha{width:43%;height:25px;top:18px}

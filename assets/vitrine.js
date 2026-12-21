@@ -1,20 +1,29 @@
 /* Vitrine de projetos: um celular com o site rolando.
-   Para adicionar um projeto: coloque a imagem longa em assets/rolagem,
-   um <img data-src> dentro de #tela e um <article class="vi"> com o mesmo data-i. */
+   Cada projeto é um <img data-src> (imagem longa em assets/rolagem) ou um
+   <video data-src> (gravação de tela em assets/videos) dentro de #tela,
+   mais um <article class="vi"> com o mesmo data-i. */
 (()=>{
  const tela=document.getElementById('tela');if(!tela)return;
- const imgs=[...tela.querySelectorAll('img')],itens=[...document.querySelectorAll('.vt-info .vi')];
+ const imgs=[...tela.querySelectorAll('img,video')],itens=[...document.querySelectorAll('.vt-info .vi')];
  const bts=[...document.querySelectorAll('#filters button')],cont=document.getElementById('cont');
  const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const VEL=60; // pixels por segundo
  let lista=itens.map((_,i)=>i),pos=0,anim=null,timer=null,visivel=false;
 
- const carrega=i=>{const im=imgs[i];if(im&&!im.src)im.src=im.dataset.src};
+ const carrega=i=>{const im=imgs[i];if(im&&!im.getAttribute('src')){im.src=im.dataset.src;if(im.tagName==='VIDEO')im.preload='auto'}};
  const para=()=>{if(anim){anim.cancel();anim=null}clearTimeout(timer)};
 
  const roda=()=>{
   para();
   const i=lista[pos],im=imgs[i];
+  if(im.tagName==='VIDEO'){
+   // gravação de tela: toca uma vez e passa para o próximo
+   im.currentTime=0;
+   anim={pause:()=>im.pause(),play:()=>{im.play().catch(()=>{})},cancel:()=>{im.pause()},get playState(){return im.ended?'finished':im.paused?'paused':'running'}};
+   im.onended=()=>{timer=setTimeout(proximo,1000)};
+   if(visivel&&!calmo)anim.play();else im.pause();
+   return;
+  }
   const vai=()=>{
    if(!visivel||calmo)return;
    const desk=im.classList.contains('desk');
@@ -29,7 +38,7 @@
 
  const mostra=()=>{
   const i=lista[pos];
-  imgs.forEach((im,k)=>{im.classList.toggle('on',k===i);if(k!==i){im.getAnimations().forEach(a=>a.cancel())}});
+  imgs.forEach((im,k)=>{im.classList.toggle('on',k===i);if(k!==i){if(im.tagName==='VIDEO')im.pause();else im.getAnimations().forEach(a=>a.cancel())}});
   itens.forEach((it,k)=>it.hidden=k!==i);
   cont.textContent=String(pos+1).padStart(2,'0')+' / '+String(lista.length).padStart(2,'0');
   carrega(i);carrega(lista[(pos+1)%lista.length]);
