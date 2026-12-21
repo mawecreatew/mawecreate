@@ -537,6 +537,9 @@ footer .copy a[href="privacidade.html"]{display:none}
 @media(max-width:900px){footer .wrap{grid-template-columns:1fr 1fr!important;gap:20px 18px}footer .wrap>:first-child{grid-column:1/-1}footer .wrap>:last-child{grid-column:auto}}
 @media(max-width:420px){footer .wrap>:last-child{grid-column:1/-1}}
 
-/* ===== cenas: transição entre seções ===== */
-html.cenas .palco{position:relative;backface-visibility:hidden}
-html.cenas body{background:#e9d6bd}
+/* ===== fotos abrindo como porta (21/dez/2026) ===== */
+.porta-foto{clip-path:inset(0 50% 0 50%);transform:scale(1.08);transition:clip-path 1.25s cubic-bezier(.7,0,.25,1) var(--ad,0s),transform 1.8s cubic-bezier(.2,.7,.2,1) var(--ad,0s)}
+.porta-foto.aberta{clip-path:inset(0 0 0 0);transform:none}
+.sc img.porta-foto{clip-path:inset(0 50% 0 50% round 15px 0 0 15px)}
+.sc img.porta-foto.aberta{clip-path:inset(0 0 0 0 round 15px 0 0 15px)}
+@media (prefers-reduced-motion:reduce){.porta-foto{clip-path:none!important;transform:none!important}}
