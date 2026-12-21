@@ -2,8 +2,8 @@
 .home .top{position:fixed;left:0;right:0;background:none;border-color:transparent;backdrop-filter:none;transition:background .35s,border-color .35s}
 .home .top.solido,.home .top.open{background:rgba(31,18,11,.95)}
 .btn-claro{background:var(--cal);color:var(--vinho);border-color:var(--cal)}
-.rua{height:150svh}
-.cenario{position:sticky;top:0;height:100svh;min-height:640px;overflow:hidden;background:#26160d;color:var(--cal)}
+.rua{height:auto}
+.cenario{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#26160d;color:var(--cal)}
 .cena{position:absolute;top:205px;left:50%;width:max(100%,calc((100svh - 205px)*.5624));-webkit-mask:linear-gradient(transparent,#000 17%);mask:linear-gradient(transparent,#000 17%);aspect-ratio:1200/2134;transform:translateX(-50%) scale(var(--z,1));transform-origin:66% 62%}
 .cena>img:first-child{width:100%;height:100%;max-width:none}
 .cena.d{display:none}
@@ -25,7 +25,7 @@
 .acoes .btn{background:#170d0833;border:1.5px solid #f6e7d2;color:var(--cal);font-size:17px;backdrop-filter:blur(2px)}.acoes .btn:hover{background:var(--cal);color:var(--vinho)}
 .acoes .btn svg{transition:transform .3s}.acoes .btn:hover svg{transform:translateX(6px)}
 .liso{color:var(--luz);text-decoration:none;font-weight:600;font-size:17px;padding:12px 0 6px;border-bottom:1.5px solid var(--luz)}.liso:hover{color:var(--luz);border-color:var(--luz)}
-.frase{opacity:calc(1 - var(--p,0)*2.2)}
+
 .home .top:not(.solido)~.wa{opacity:0;pointer-events:none}.home .wa{transition:opacity .3s}
 @media(min-width:760px) and (min-aspect-ratio:13/10){
  .cena.m{display:none}

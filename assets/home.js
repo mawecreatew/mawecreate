@@ -5,9 +5,9 @@ const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let pedido=false;
 const anda=()=>{
  pedido=false;
- const p=calmo?(scrollY>innerHeight*.6?1:0):Math.min(1,Math.max(0,scrollY/(rua.offsetHeight-innerHeight)));
- if(!calmo){c.style.setProperty('--p',p);c.style.setProperty('--z',1+p*p*1.5)}
- top.classList.toggle('solido',p>.66);
+ const p=scrollY>60?1:0;
+ 
+ top.classList.toggle("solido",p>0);
 };
 anda();addEventListener('scroll',()=>{if(!pedido){pedido=true;requestAnimationFrame(anda)}},{passive:true});
 if(noite&&!calmo&&'IntersectionObserver' in window){
