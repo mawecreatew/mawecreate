@@ -505,3 +505,22 @@ footer{background:var(--noite)}footer h4{color:var(--luz)}footer .copy{border-co
 @media(max-width:900px){.top.open nav{background:var(--noite);border-color:#fbf5ea26}.top.open nav a,.top.open nav .dd{border-color:#fbf5ea22}.top.open .ddb,.top.open .navcta{color:var(--luz)}}
 .hero .wrap.article-head{grid-template-columns:minmax(0,1fr)}.article-head h1,.article-head .lead{max-width:820px}
 .article .cta-box p{color:#f3e0d4}.article .cta-box a{color:var(--cal)}.article .cta-box a.btn-gold{color:var(--vinho)}
+
+/* ===== versão clara: areia e vinho (21/dez/2026) ===== */
+:root{--noite:#f1e4d1;--cafe:#f1e4d1}
+.top,.top.solido{background:rgba(251,245,234,.96);border-color:var(--line)}
+nav a,.ddb{color:var(--ink)}nav a:hover,.ddb:hover,.dd.open .ddb{color:var(--vinho)}
+nav>a[aria-current]{color:var(--vinho);box-shadow:0 8px 0 -6px var(--vinho)}
+.top .brand .wm,.top .brand .wm small{color:var(--vinho)}
+.menu{color:var(--ink);border-color:#2e1d1555}
+.top .btn-line{color:var(--ink);border-color:var(--ink)}.top .btn-line:hover{background:var(--vinho);border-color:var(--vinho);color:var(--cal)}
+.ddm{background:#fffdf8;border-color:var(--line)}.ddm b{color:var(--vinho)}.ddm small{color:var(--mute)}.ddm a:hover{background:#f1e4d1}
+@media(max-width:900px){.top.open nav{background:var(--cal);border-color:var(--line)}.top.open nav a,.top.open nav .dd{border-color:var(--line)}.top.open .ddb,.top.open .navcta{color:var(--vinho)}}
+.hero{background:#f1e4d1}
+.hero h1,.svhero h1,.article-head h1{color:var(--vinho)}
+.hero .lead,.hero .meta,.article-head .meta{color:#4d382c}.hero .eyebrow,.hero .back{color:var(--vinho)}
+.hero .btn-line{color:var(--vinho);border-color:var(--vinho)}.hero .btn-line:hover{background:var(--vinho);color:var(--cal)}
+.hero .arco{border-color:#fbf5ea}
+footer{background:#f1e4d1;color:var(--ink);border-top:1px solid var(--line)}
+footer a,footer .mute,footer .copy,footer .brand .wm,footer .brand .wm small{color:var(--ink)}
+footer h4{color:var(--vinho)}footer a:hover{color:var(--vinho)}footer .copy{border-color:var(--line)}
