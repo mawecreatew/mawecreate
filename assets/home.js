@@ -10,7 +10,7 @@ const anda=()=>{
  top.classList.toggle('solido',p>.66);
 };
 anda();addEventListener('scroll',()=>{if(!pedido){pedido=true;requestAnimationFrame(anda)}},{passive:true});
-if(!calmo&&'IntersectionObserver' in window){
+if(noite&&!calmo&&'IntersectionObserver' in window){
  noite.classList.add('apagada');
  new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){noite.classList.remove('apagada');o.disconnect()}},{threshold:.35}).observe(noite);
 }
