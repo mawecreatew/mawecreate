@@ -227,3 +227,10 @@
  .cena.m{order:2;position:relative;top:auto;left:auto;transform:none;width:100%;margin-top:-18%;-webkit-mask:linear-gradient(transparent,#000 24%);mask:linear-gradient(transparent,#000 24%)}
 }
 @media not all and (min-width:760px) and (min-aspect-ratio:13/10){.frase{padding-top:96px}.acoes{margin-top:16px;gap:0}.cena.m{margin-top:-30%;-webkit-mask:linear-gradient(transparent 4%,#000 26%);mask:linear-gradient(transparent 4%,#000 26%)}}
+/* celular: mesma fachada clara do computador, recortada na placa e na porta */
+@media not all and (min-width:760px) and (min-aspect-ratio:13/10){
+ .cenario{background:#26160d}
+ .cena.m{aspect-ratio:1478/1587;margin-top:-6%;-webkit-mask:linear-gradient(transparent,#000 14%);mask:linear-gradient(transparent,#000 14%)}
+ .m .placa,.m .sombra{left:14.99%;top:21.98%;width:19.05%}
+ .m .lume{left:68%;top:46%;width:22%;height:20%}
+}
