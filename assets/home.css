@@ -252,3 +252,30 @@
  .acoes{margin-top:auto;flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 22px}
 }
 @media not all and (min-width:760px) and (min-aspect-ratio:13/10){.cenario::after{height:30%;background:linear-gradient(0deg,rgba(24,14,8,.72) 10%,rgba(24,14,8,0))}}
+
+/* ===== celular: parede clara com o texto em vinho, igual à referência (21/dez/2026) ===== */
+.frase h1 em{font-style:normal}
+@media not all and (min-width:760px) and (min-aspect-ratio:13/10){
+ .cenario{background:#f6dcc6}
+ .cenario::before,.cenario::after{display:none}
+ .cena.m{width:max(100%,calc(min(100svh,980px)*.51));aspect-ratio:1206/2365}
+ .m .placa,.m .sombra{left:24.88%;top:67.02%;width:23.22%;transform-origin:44.6% 2%}
+ .m .sombra{filter:brightness(0) blur(10px);opacity:.28;translate:7% 2.5%}
+ .frase{padding-top:96px}
+ .frase .olho{color:var(--vinho);opacity:1}
+ .frase h1{color:var(--vinho);text-shadow:none;font-size:clamp(36px,10.4vw,48px)}
+ .frase h1 em{font-style:italic;font-variation-settings:'SOFT' 100,'opsz' 144,'WONK' 1}
+ .frase .sub{color:#4a3a30;text-shadow:none;font-size:16px;max-width:31ch}
+ .acoes{margin-top:26px;flex-direction:column;align-items:flex-start;gap:14px}
+ .frase-cta{color:var(--vinho)!important;font-weight:600}
+ .frase-cta svg{stroke:var(--vinho)}
+ .acoes .liso{color:#3a2a20!important;border-bottom:0!important;box-shadow:none!important;text-decoration:none;font-weight:600;padding:0}
+ .home .top:not(.solido):not(.open) .brand .wm,.home .top:not(.solido):not(.open) .brand{color:var(--vinho)}
+ .home .top:not(.solido):not(.open) .brand img{filter:none}
+ .home .top:not(.solido):not(.open) .menu-btn,.home .top:not(.solido):not(.open) .burger,.home .top:not(.solido):not(.open) button[aria-controls]{color:var(--vinho);border-color:transparent;background:transparent}
+}
+@media not all and (min-width:760px) and (min-aspect-ratio:13/10){
+ .home .top:not(.solido):not(.open) .wm,.home .top:not(.solido):not(.open) .wm small{color:var(--vinho)!important}
+ .home .top:not(.solido):not(.open) .menu{color:var(--vinho)!important;border-color:transparent!important;background:transparent!important;font-size:28px}
+ .frase-cta,.acoes .liso{text-shadow:none!important}
+}
