@@ -6,7 +6,7 @@
 <title>Diagnóstico gratuito | MaweCreate</title>
 <meta name="description" content="Responda 5 perguntas rápidas e descubra o que o seu negócio precisa primeiro: site, Google Meu Negócio, cardápio digital, landing page ou sistema.">
 <link rel="canonical" href="https://mawecreate.com.br/diagnostico.html">
-<meta name="theme-color" content="#FCF9F7">
+<meta name="theme-color" content="#fbf5ea">
 <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
@@ -20,17 +20,15 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/fontes.css">
 <style>
 :root{
-  --bg:#FCF9F7; --bg2:#fff; --bg3:#fff; --line:#EEE2DE;
-  --cream:#3A2D30; --soft:#716367; --rose:#A65A64; --rose2:#934D57; --wine:#934D57;
-  --serif:'Instrument Serif',Georgia,serif; --sans:'Instrument Sans',system-ui,sans-serif;
+  --bg:#f1e4d1; --bg2:#fffdf8; --bg3:#fffdf8; --line:rgba(107,30,46,.18);
+  --cream:#2e1d15; --soft:#6b5447; --rose:#6b1e2e; --rose2:#6b1e2e; --wine:#6b1e2e;
+  --serif:Fraunces,Georgia,serif; --sans:'Instrument Sans',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-body{min-height:100vh;background:radial-gradient(120% 60% at 50% 0%,rgba(166,90,100,.16),transparent 60%),var(--bg);color:var(--cream);font-family:var(--sans);font-weight:400;line-height:1.5;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;background:var(--bg);color:var(--cream);font-family:var(--sans);font-weight:400;line-height:1.5;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit}
 .page{width:min(480px,100% - 36px);margin:0 auto;padding:26px 0 40px}
@@ -39,11 +37,11 @@ button{font-family:inherit}
 .bar-top a{font-size:14px;color:var(--soft)}
 .bar-top img{width:96px;height:auto}
 
-.prog{height:4px;border-radius:99px;background:rgba(58,45,48,.1);overflow:hidden}
+.prog{height:4px;border-radius:99px;background:#fff;overflow:hidden}
 .prog i{display:block;height:100%;width:0;background:var(--rose);border-radius:99px;transition:width .35s ease}
 .count{font-size:13px;color:var(--soft);margin:10px 0 24px;letter-spacing:.04em}
 
-.intro .eyebrow,.res .eyebrow{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--rose)}
+.intro .eyebrow,.res .eyebrow{font-size:16px;font-weight:600;color:var(--rose)}
 .intro h1{font-family:var(--serif);font-weight:400;font-size:40px;line-height:1.05;margin:12px 0 14px}
 .intro h1 em{color:var(--rose2)}
 .intro p{font-size:17px;color:var(--soft);max-width:34ch}
@@ -56,25 +54,25 @@ button{font-family:inherit}
 .opts{display:grid;gap:10px}
 .opt{width:100%;text-align:left;cursor:pointer;padding:16px 18px;border-radius:16px;background:var(--bg2);border:1px solid var(--line);color:var(--cream);font-size:17px;font-weight:500;line-height:1.3;transition:border-color .2s,background .2s,transform .15s}
 .opt small{display:block;font-size:14px;font-weight:400;color:var(--soft);margin-top:3px}
-.opt:hover{border-color:rgba(58,45,48,.32)}
+.opt:hover{border-color:var(--wine)}
 .opt:active{transform:scale(.985)}
-.opt.sel{background:var(--rose);color:#fff;border-color:var(--rose)}
-.opt.sel small{color:#fff}
+.opt.sel{background:var(--wine);color:#fbf7f0;border-color:var(--wine)}
+.opt.sel small{color:#f1e0dc}
 .back{margin-top:18px;background:none;border:0;color:var(--soft);font-size:15px;cursor:pointer;padding:6px 0}
 
 .btn{display:flex;justify-content:center;align-items:center;gap:8px;width:100%;padding:17px 20px;border-radius:999px;font-size:17px;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .15s}
 .btn:active{transform:scale(.985)}
-.btn-main{background:var(--rose);color:#fff}
-.btn-line{background:none;border-color:rgba(58,45,48,.28);color:var(--cream);font-weight:500}
+.btn-main{background:var(--rose);color:#fbf7f0}
+.btn-line{background:none;border-color:var(--wine);color:var(--cream);font-weight:500}
 
 .res h2{font-family:var(--serif);font-weight:400;font-size:38px;line-height:1.05;margin:10px 0 12px}
 .res .why{font-size:17px;color:var(--soft)}
 .card{margin:22px 0 14px;padding:20px;border-radius:20px;background:var(--bg2);border:1px solid var(--line)}
-.card .k{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose)}
+.card .k{font-size:15px;font-weight:600;color:var(--rose)}
 .card ul{list-style:none;margin-top:12px;display:grid;gap:9px}
 .card li{font-size:16px;display:flex;gap:10px;align-items:flex-start}
 .card li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--rose);margin-top:9px}
-.next{display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border-radius:20px;background:linear-gradient(140deg,rgba(166,90,100,.2),rgba(166,90,100,.06));border:1px solid rgba(166,90,100,.22);margin-bottom:22px}
+.next{display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border-radius:20px;background:#fbf7f0;border:1px solid rgba(107,30,46,.2);margin-bottom:22px}
 .next .n{flex:none;font-family:var(--serif);font-style:italic;font-size:30px;line-height:1;color:var(--rose2)}
 .next b{display:block;font-size:17px;font-weight:600}
 .next p{font-size:15px;color:var(--soft);margin-top:3px}
@@ -82,27 +80,28 @@ button{font-family:inherit}
 .res .acts{display:grid;gap:10px}
 .res .note{font-size:13px;color:var(--soft);text-align:center;margin-top:14px}
 .res .links{display:flex;justify-content:center;gap:22px;margin-top:18px;font-size:15px}
-.res .links a,.res .links button{color:var(--rose2);background:none;border:0;cursor:pointer;font-size:15px;border-bottom:1px solid rgba(166,90,100,.35);padding-bottom:2px}
+.res .links a,.res .links button{color:var(--rose2);background:none;border:0;cursor:pointer;font-size:15px;border-bottom:1px solid rgba(107,30,46,.4);padding-bottom:2px}
 
 .step{display:none}
 .step.on{display:block;animation:in .45s ease}
 @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 
-.cookie{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;max-width:440px;margin:0 auto;padding:18px;border-radius:18px;background:var(--bg3);border:1px solid var(--line);box-shadow:0 20px 50px rgba(90,50,55,.28);display:grid;gap:10px;font-size:13px;color:var(--soft)}
+.cookie{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;max-width:440px;margin:0 auto;padding:18px;border-radius:18px;background:var(--bg3);border:1px solid var(--line);box-shadow:0 20px 50px rgba(51,38,42,.4);display:grid;gap:10px;font-size:13px;color:var(--soft)}
 .cookie[hidden]{display:none}
 .cookie strong{color:var(--cream);font-weight:500;font-size:14px}
 .cookie a{text-decoration:underline}
 .cookie .row{display:flex;gap:10px}
-.cookie button{font-size:13px;padding:9px 18px;border-radius:999px;cursor:pointer;border:1px solid rgba(58,45,48,.3);background:none;color:var(--cream)}
-.cookie button[data-c="aceito"]{background:var(--rose);border-color:var(--rose);color:#fff}
+.cookie button{font-size:13px;padding:9px 18px;border-radius:999px;cursor:pointer;border:1px solid rgba(107,30,46,.4);background:none;color:var(--cream)}
+.cookie button[data-c="aceito"]{background:var(--rose);border-color:var(--rose);color:#fbf7f0}
 @media (prefers-reduced-motion:reduce){.step.on{animation:none}*{transition:none!important}}
+h1,h2,.dg strong,.sv b{font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-.025em}h1,h2,.sv b{color:#6b1e2e}
 </style>
 </head>
 <body>
 <main class="page">
   <div class="bar-top">
     <a href="links.html">← Voltar</a>
-    <a href="links.html" aria-label="MaweCreate"><img src="assets/logo-mawecreate.png" alt="MaweCreate" width="420" height="214"></a>
+    <a href="links.html" aria-label="MaweCreate"><img src="assets/logo-mawecreate-vinho.png" alt="MaweCreate" width="420" height="214"></a>
   </div>
 
   <div class="prog" aria-hidden="true"><i id="prog"></i></div>
@@ -267,6 +266,7 @@ button{font-family:inherit}
   $('redo').addEventListener('click', function(){ ans = {}; show(0); });
 })();
 </script>
+<script src="assets/abre.js" defer></script>
 <script src="assets/site.js" defer></script>
 <div class="cookie" id="cookie" role="dialog" aria-label="Aviso de cookies" hidden>
  <strong>Este site usa cookies</strong>

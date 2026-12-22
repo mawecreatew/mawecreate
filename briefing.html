@@ -7,38 +7,36 @@
 <!-- Página privada: só abre com o link do cliente. Fica fora do menu, do sitemap e das buscas. -->
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#FCF9F7">
+<meta name="theme-color" content="#fbf5ea">
 <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="assets/fontes.css">
 <style>
-:root{--tinta:#3A2D30;--vinho:#A65A64;--rosa:#F3D3D2;--papel:#FCF9F7;--fumaca:#7D6F73;--linha:#E6D8D4}
+:root{--tinta:#2e1d15;--vinho:#6B1E2E;--rosa:#E9C6CC;--papel:#fbf7f0;--fumaca:#8C8A93;--linha:#DDD3CF}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--papel);color:var(--tinta);font:19px/1.55 "Instrument Sans",system-ui,sans-serif;-webkit-text-size-adjust:100%}
-.top{background:var(--vinho);color:#fff;padding:18px max(5vw,20px)}
+body{background:#f1e4d1;color:var(--tinta);font:19px/1.55 "Instrument Sans",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.top{background:#fbf5ea;border-bottom:1px solid rgba(107,30,46,.16);color:var(--papel);padding:18px max(5vw,20px)}
 .top .in{max-width:680px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .wm{display:inline-grid;justify-items:center;line-height:1;text-decoration:none;color:var(--papel)}
 .wm .w{font-family:Fraunces,serif;font-variation-settings:"SOFT" 100,"opsz" 144;font-weight:500;font-size:30px;letter-spacing:-.01em}
 .wm em{font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144;font-style:italic}
 .wm small{font-size:9px;letter-spacing:.5em;margin:4px -.5em 0 0;opacity:.8}
-.top .k{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#fff}
+.top .k{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--vinho)}
 main{max-width:680px;margin:0 auto;padding:28px max(5vw,20px) 120px}
 .hi{padding:6px 0 26px}
 .hi .k{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--vinho)}
-.hi h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(40px,11vw,60px);line-height:.98;margin:12px 0 14px;letter-spacing:-.01em}
-.hi h1 i{background:linear-gradient(transparent 58%,var(--rosa) 58%,var(--rosa) 92%,transparent 92%);padding:0 .08em}
-.hi p{margin:0;color:#716367}
+.hi h1{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(40px,11vw,60px);line-height:.98;margin:12px 0 14px;letter-spacing:-.01em}
+.hi h1{color:var(--vinho)}
+.hi p{margin:0;color:#4A4752}
 .bar{height:6px;border-radius:9px;background:var(--linha);overflow:hidden;margin:0 0 10px}
 .bar i{display:block;height:100%;width:0;background:var(--vinho);transition:width .3s}
 .count{font-size:15px;color:var(--fumaca);margin:0 0 22px}
-.step{display:none;background:#fff;border-radius:26px;padding:28px 24px;box-shadow:0 18px 40px rgba(90,50,55,.08)}
+.step{display:none;background:#fff;border-radius:26px;padding:28px 24px;box-shadow:0 18px 40px rgba(51,38,42,.1)}
 .step.on{display:block;animation:in .35s ease}
 @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .step .sec{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--vinho);margin:0 0 10px}
-.step h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(30px,8vw,40px);line-height:1.05;margin:0 0 10px}
-.step .h{color:#716367;font-size:17px;margin:0 0 20px}
+.step h2{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(30px,8vw,40px);line-height:1.05;margin:0 0 10px}
+.step .h{color:#5A5762;font-size:17px;margin:0 0 20px}
 label.f{display:grid;gap:8px;font-weight:600;font-size:17px;margin-bottom:18px}
 input.t,textarea{width:100%;font:19px "Instrument Sans",sans-serif;color:var(--tinta);background:var(--papel);border:1.5px solid var(--linha);border-radius:16px;padding:15px 16px}
 textarea{min-height:140px;resize:vertical;line-height:1.5}
@@ -53,7 +51,7 @@ input.t:focus,textarea:focus{outline:none;border-color:var(--vinho);background:#
 .err{color:var(--vinho);font-weight:600;font-size:16px;min-height:22px;margin:4px 0 0}
 .nav{display:flex;gap:12px;margin-top:18px}
 .btn{flex:1;min-height:58px;border-radius:999px;font:600 18px "Instrument Sans",sans-serif;cursor:pointer;border:1.5px solid var(--tinta);background:transparent;color:var(--tinta)}
-.btn.p{background:var(--vinho);border-color:var(--vinho);color:#fff}
+.btn.p{background:var(--vinho);border-color:var(--vinho);color:var(--papel)}
 .btn.v{background:var(--vinho);border-color:var(--vinho);color:var(--papel)}
 .btn.back{flex:0 0 auto;padding:0 22px}
 .saved{font-size:15px;color:var(--fumaca);text-align:center;margin:18px 0 0}
@@ -63,10 +61,10 @@ input.t:focus,textarea:focus{outline:none;border-color:var(--vinho);background:#
 .rev span{white-space:pre-wrap}
 .note{background:var(--papel);border-left:4px solid var(--vinho);border-radius:12px;padding:16px 18px;font-size:17px;margin:20px 0 0}
 .gate,.done{text-align:center;padding:40px 10px}
-.gate h1,.done h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(38px,10vw,54px);line-height:1;margin:0 0 16px}
-.gate p,.done p{color:#716367;margin:0 auto 26px;max-width:34ch}
-.gate a,.done a{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;border-radius:999px;background:var(--vinho);color:#fff;font-weight:600;text-decoration:none}
-.seal{width:120px;height:120px;margin:0 auto 26px;border-radius:50%;background:var(--vinho);display:grid;place-items:center;color:var(--papel);font-family:Fraunces,serif;font-variation-settings:"SOFT" 100;font-size:30px;line-height:.9;text-align:center;box-shadow:inset 0 0 0 8px rgba(255,255,255,.3)}
+.gate h1,.done h1{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(38px,10vw,54px);line-height:1;margin:0 0 16px}
+.gate p,.done p{color:#4A4752;margin:0 auto 26px;max-width:34ch}
+.gate a,.done a{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;border-radius:999px;background:var(--vinho);color:var(--papel);font-weight:600;text-decoration:none}
+.seal{width:120px;height:120px;margin:0 auto 26px;border-radius:50%;background:var(--vinho);display:grid;place-items:center;color:var(--papel);font-family:Fraunces,serif;font-variation-settings:"SOFT" 100;font-size:30px;line-height:.9;text-align:center;box-shadow:inset 0 0 0 8px rgba(107,30,46,.4)}
 .gen{background:#fff;border-radius:26px;padding:28px 24px}
 .gen code{display:block;word-break:break-all;background:var(--papel);border-radius:12px;padding:14px;font-size:15px;margin:10px 0 14px}
 @media (prefers-reduced-motion:reduce){.step.on{animation:none}.bar i{transition:none}}
