@@ -279,3 +279,13 @@
  .home .top:not(.solido):not(.open) .menu{color:var(--vinho)!important;border-color:transparent!important;background:transparent!important;font-size:28px}
  .frase-cta,.acoes .liso{text-shadow:none!important}
 }
+/* celular: referência com plantinha (22/dez/2026) */
+@media not all and (min-width:760px) and (min-aspect-ratio:13/10){
+ .cenario{background:#f7e1cf}
+ .cena.m{width:max(100%,calc(min(100svh,980px)*.4595));aspect-ratio:850/1850}
+ .m .placa,.m .sombra{left:25.29%;top:69.73%;width:21.76%;transform-origin:40.5% 2%}
+}
+@media not all and (min-width:760px) and (min-aspect-ratio:13/10){
+ .frase-cta{font:400 23px/1.1 Fraunces,Georgia,serif!important;font-variation-settings:'SOFT' 100,'opsz' 144;letter-spacing:-.02em}
+ .acoes .liso{color:var(--vinho)!important;font:400 21px/1.1 Fraunces,Georgia,serif!important;font-variation-settings:'SOFT' 100,'opsz' 144}
+}
