@@ -289,3 +289,11 @@
  .frase-cta{font:400 23px/1.1 Fraunces,Georgia,serif!important;font-variation-settings:'SOFT' 100,'opsz' 144;letter-spacing:-.02em}
  .acoes .liso{color:var(--vinho)!important;font:400 21px/1.1 Fraunces,Georgia,serif!important;font-variation-settings:'SOFT' 100,'opsz' 144}
 }
+/* celular: botões do início visíveis sobre a foto (22/dez/2026) */
+@media not all and (min-width:760px) and (min-aspect-ratio:13/10){
+ .cenario{min-height:760px}
+ .acoes{gap:10px!important;width:100%;max-width:360px}
+ .frase-cta{width:100%;display:flex!important;justify-content:space-between;align-items:center;background:var(--vinho);color:var(--cal)!important;padding:16px 22px!important;border-radius:999px;font:600 16.5px/1.2 'Instrument Sans',system-ui,sans-serif!important;letter-spacing:0!important;box-shadow:0 14px 30px -14px rgba(107,30,46,.55)}
+ .frase-cta svg{stroke:var(--cal)!important}
+ .acoes .liso{width:100%;text-align:center;color:var(--vinho)!important;border:1px solid rgba(107,30,46,.35)!important;border-radius:999px;padding:14px 22px!important;background:rgba(251,245,234,.72);backdrop-filter:blur(8px);font:600 16px/1.2 'Instrument Sans',system-ui,sans-serif!important}
+}
